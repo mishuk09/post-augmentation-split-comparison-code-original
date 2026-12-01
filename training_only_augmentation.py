@@ -6,8 +6,8 @@ that never informed generation:
 
 1. Reuse the pipeline's cleaning, primary 157/18 split and group-disjoint 126/31
    real-only development split (identical rows to the real-only branch).
-2. For each non-generative method, generate synthetic rows from the 126 training
-   rows only; fit every grid candidate on 126 real + synthetic rows; select by
+2. For each of the six augmentation methods, generate synthetic rows from the 126
+   training rows only; fit every grid candidate on 126 real + synthetic rows; select by
    validation MSE on the 31 real validation rows (no synthetic validation rows).
 3. Final refit: regenerate from all 157 development rows with the same method and
    seed, refit the selected configuration on 157 real + synthetic rows, and
@@ -15,11 +15,13 @@ that never informed generation:
 4. A "real_only_check" arm (no synthetic rows) must reproduce the published
    real-only results; the script stops if it does not.
 
-GAN and CTGAN are not included (PyTorch/ctgan were unavailable in the environment
-where this arm was run).
+GAN and CTGAN (added 1 Dec 2026) are trained on the 126 training rows only. They
+have no parent rows, so their leakage control is that the generator input is checked
+to be exactly the 126 training rows. The four direct methods run first, so their
+results and bootstrap intervals are identical to the 19 Nov run.
 
 Usage:  python training_only_augmentation.py [path/to/data.xls or data.csv]
-Output: outputs/corrected_ml/comparisons/training_only_augmentation_20261119/
+Output: outputs/corrected_ml/comparisons/training_only_augmentation_six_methods_20261201/
 """
 from __future__ import annotations
 
@@ -39,7 +41,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.audit import audit_and_prepare_dataset  # noqa: E402
 from src.augmentation import (  # noqa: E402
-    EMPIRICAL_NOISE, MIDPOINT, RANDOM_INTERPOLATION, SMOGN, generate_training_rows,
+    CTGAN, EMPIRICAL_NOISE, GAN, MIDPOINT, RANDOM_INTERPOLATION, SMOGN, generate_training_rows,
 )
 from src.config import FEATURES, TARGET, RunConfig  # noqa: E402
 from src.data_loader import load_source_dataset  # noqa: E402
@@ -49,13 +51,15 @@ from src.models import build_ml_model_specs  # noqa: E402
 from src.splitting import create_development_split, create_primary_split  # noqa: E402
 from src.training import _fit_validation_search  # noqa: E402
 
-OUT = ROOT / "outputs" / "corrected_ml" / "comparisons" / "training_only_augmentation_20261119"
+OUT = ROOT / "outputs" / "corrected_ml" / "comparisons" / "training_only_augmentation_six_methods_20261201"
 METHODS = {
     "real_only_check": None,
     "midpoint_interpolation": MIDPOINT,
     "constrained_random_interpolation": RANDOM_INTERPOLATION,
     "empirically_calibrated_noise": EMPIRICAL_NOISE,
     "smogn_sensitivity": SMOGN,
+    "gan_exploratory": GAN,
+    "ctgan_exploratory": CTGAN,
 }
 PUBLISHED_REAL_ONLY = {"val_mse": 0.014134, "test_mse": 0.018823}  # Table 4.5 (scikit-learn 1.9.0)
 PUBLISHED_STABLE = {"Random Forest": 0.026145, "Support Vector Regression": 0.020566, "Decision Tree": 0.025784}  # Table 4.6 real-only test MSE
@@ -89,7 +93,8 @@ def augment(rows: pd.DataFrame, method: str | None, config: RunConfig) -> tuple[
     X = rows[FEATURES].copy()
     X.index = rows["Source_Row_ID"].astype(str)
     synthetic = generate_training_rows(X, rows[TARGET].to_numpy(), method, config.random_state,
-                                       synthetic_ratio=config.synthetic_ratio)
+                                       synthetic_ratio=config.synthetic_ratio,
+                                       gan_epochs=config.gan_epochs, ctgan_epochs=config.ctgan_epochs)
     synth = synthetic[FEATURES + [TARGET]].copy()
     synth["Data_Origin"] = "Synthetic"
     combined = pd.concat([rows[FEATURES + [TARGET, "Data_Origin"]].reset_index(drop=True), synth],
@@ -131,6 +136,7 @@ def main() -> None:
             used = parent_ids(train_synth)
             leaked = used & set(valid_real["Source_Row_ID"].astype(str)) | used & set(test_real["Source_Row_ID"].astype(str))
             assert not leaked, f"{strategy}: synthetic parents from validation/test {leaked}"
+            assert train_synth.attrs["augmentation_input_rows"] == len(train_real), f"{strategy}: generator input was not the 126 training rows"
         final_pool, final_synth = augment(dev_real, method, config)
         for model_name, (estimator, grid) in specs.items():
             best, params, val_metrics, *_ = _fit_validation_search(
