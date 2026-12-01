@@ -1,0 +1,316 @@
+Model,Evaluation_Stage,Pool_Row_ID,Source_Row_ID,Data_Origin,Augmentation_Method,Temperature_C,Feed_Rate_rpm,Pressure_kPa,Actual_Ammonia_ppm,Predicted_Ammonia_ppm,Residual_Actual_minus_Predicted,Absolute_Error,Squared_Error
+Random Forest,post_augmentation_validation,REAL_4,4,Original,none,44.0,6.0,200.0,0.3,0.4255000000000006,-0.1255000000000006,0.1255000000000006,0.015750250000000153
+Random Forest,post_augmentation_validation,REAL_6,6,Original,none,47.0,6.0,200.0,0.5,0.5124999999999997,-0.012499999999999734,0.012499999999999734,0.00015624999999999334
+Random Forest,post_augmentation_validation,REAL_9,9,Original,none,49.0,6.0,200.0,0.9,0.7980000000000004,0.10199999999999965,0.10199999999999965,0.010403999999999927
+Random Forest,post_augmentation_validation,REAL_13,13,Original,none,53.0,6.0,200.0,1.3,1.2320000000000015,0.0679999999999985,0.0679999999999985,0.004623999999999797
+Random Forest,post_augmentation_validation,REAL_23,23,Original,none,70.0,6.0,200.0,2.1,2.1069583333333357,-0.00695833333333562,0.00695833333333562,4.84184027778096e-05
+Random Forest,post_augmentation_validation,REAL_31,31,Original,none,80.0,6.0,200.0,1.5,1.4815,0.01849999999999996,0.01849999999999996,0.00034224999999999853
+Random Forest,post_augmentation_validation,REAL_32,32,Original,none,82.0,6.0,200.0,1.5,1.4159999999999995,0.08400000000000052,0.08400000000000052,0.007056000000000087
+Random Forest,post_augmentation_validation,REAL_40,40,Original,none,94.0,6.0,200.0,1.2,1.1904999999999961,0.009500000000003839,0.009500000000003839,9.025000000007294e-05
+Random Forest,post_augmentation_validation,REAL_91,91,Original,none,53.0,4.0,400.0,1.3,1.047999999999999,0.2520000000000011,0.2520000000000011,0.06350400000000056
+Random Forest,post_augmentation_validation,REAL_97,97,Original,none,60.0,4.0,400.0,2.2,2.115499999999996,0.08450000000000424,0.08450000000000424,0.007140250000000716
+Random Forest,post_augmentation_validation,REAL_98,98,Original,none,62.0,4.0,400.0,2.3,2.239500000000003,0.06049999999999667,0.06049999999999667,0.003660249999999597
+Random Forest,post_augmentation_validation,REAL_112,112,Original,none,82.0,4.0,400.0,1.4,1.3778916666666683,0.02210833333333162,0.02210833333333162,0.0004887784027777021
+Random Forest,post_augmentation_validation,REAL_116,116,Original,none,90.0,4.0,400.0,0.8,0.7995333333333329,0.0004666666666671704,0.0004666666666671704,2.177777777782479e-07
+Random Forest,post_augmentation_validation,REAL_119,119,Original,none,91.0,4.0,400.0,1.0,0.9912833333333316,0.008716666666668371,0.008716666666668371,7.59802777778075e-05
+Random Forest,post_augmentation_validation,REAL_134,134,Original,none,56.0,6.0,400.0,1.9,1.8109999999999966,0.0890000000000033,0.0890000000000033,0.007921000000000587
+Random Forest,post_augmentation_validation,REAL_136,136,Original,none,59.0,6.0,400.0,2.2,2.0600000000000027,0.13999999999999746,0.13999999999999746,0.019599999999999288
+Random Forest,post_augmentation_validation,REAL_137,137,Original,none,62.0,6.0,400.0,2.4,2.2645000000000013,0.13549999999999862,0.13549999999999862,0.018360249999999627
+Random Forest,post_augmentation_validation,REAL_138,138,Original,none,65.0,6.0,400.0,2.5,2.5155000000000016,-0.015500000000001624,0.015500000000001624,0.00024025000000005032
+Random Forest,post_augmentation_validation,REAL_145,145,Original,none,73.0,6.0,400.0,1.9,1.7562999999999998,0.14370000000000016,0.14370000000000016,0.020649690000000047
+Random Forest,post_augmentation_validation,REAL_147,147,Original,none,76.0,6.0,400.0,1.5,1.6270374999999988,-0.1270374999999988,0.1270374999999988,0.016138526406249697
+Random Forest,post_augmentation_validation,REAL_154,154,Original,none,86.0,6.0,400.0,0.9,0.9154833333333364,-0.015483333333336402,0.015483333333336402,0.00023973361111120613
+Random Forest,post_augmentation_validation,REAL_160,160,Original,none,40.0,4.0,600.0,0.0,0.0,0.0,0.0,0.0
+Random Forest,post_augmentation_validation,REAL_178,178,Original,none,65.0,4.0,600.0,2.2,2.402999999999993,-0.20299999999999274,0.20299999999999274,0.041208999999997054
+Random Forest,post_augmentation_validation,REAL_181,181,Original,none,68.0,4.0,600.0,2.3,2.221999999999993,0.07800000000000695,0.07800000000000695,0.006084000000001084
+Random Forest,post_augmentation_validation,REAL_183,183,Original,none,69.0,4.0,600.0,2.1,2.0975750000000026,0.002424999999997457,0.002424999999997457,5.8806249999876665e-06
+Random Forest,post_augmentation_validation,REAL_186,186,Original,none,74.0,4.0,600.0,1.6,1.604500000000001,-0.004500000000000837,0.004500000000000837,2.025000000000753e-05
+Random Forest,post_augmentation_validation,REAL_196,196,Original,none,92.0,4.0,600.0,0.7,0.6660672619047628,0.033932738095237114,0.033932738095237114,0.001151430714639956
+Random Forest,post_augmentation_validation,REAL_204,204,Original,none,47.0,6.0,600.0,0.8,0.764,0.03600000000000003,0.03600000000000003,0.0012960000000000022
+Random Forest,post_augmentation_validation,REAL_213,213,Original,none,58.0,6.0,600.0,1.9,1.893499999999999,0.0065000000000008384,0.0065000000000008384,4.22500000000109e-05
+Random Forest,post_augmentation_validation,REAL_221,221,Original,none,69.0,6.0,600.0,2.2,2.1665095238095216,0.033490476190478624,0.033490476190478624,0.0011216119954650155
+Random Forest,post_augmentation_validation,REAL_224,224,Original,none,71.0,6.0,600.0,2.0,2.0401892857142823,-0.040189285714282263,0.040189285714282263,0.0016151786862242123
+Random Forest,post_augmentation_validation,REAL_225,225,Original,none,73.0,6.0,600.0,1.7,1.716208333333328,-0.01620833333332805,0.01620833333332805,0.00026271006944427323
+Random Forest,post_augmentation_validation,REAL_231,231,Original,none,84.0,6.0,600.0,1.4,1.1925000000000026,0.20749999999999735,0.20749999999999735,0.0430562499999989
+Random Forest,post_augmentation_validation,REAL_234,234,Original,none,90.0,6.0,600.0,0.9,0.9432916666666686,-0.043291666666668616,0.043291666666668616,0.0018741684027779465
+Random Forest,post_augmentation_validation,REAL_236,236,Original,none,94.0,6.0,600.0,0.9,0.9550750000000007,-0.05507500000000065,0.05507500000000065,0.0030332556250000716
+Random Forest,post_augmentation_validation,SYN_0007,,Synthetic duplicate control,bootstrap-resampling,60.0,6.0,200.0,2.0,2.0115000000000007,-0.011500000000000732,0.011500000000000732,0.00013225000000001682
+Random Forest,post_augmentation_validation,SYN_0016,,Synthetic duplicate control,bootstrap-resampling,85.0,4.0,600.0,0.9,0.9070000000000029,-0.007000000000002893,0.007000000000002893,4.90000000000405e-05
+Random Forest,post_augmentation_validation,SYN_0020,,Synthetic duplicate control,bootstrap-resampling,50.0,6.0,400.0,0.8,0.8085000000000009,-0.00850000000000084,0.00850000000000084,7.225000000001428e-05
+Random Forest,post_augmentation_validation,SYN_0021,,Synthetic duplicate control,bootstrap-resampling,65.0,6.0,400.0,2.5,2.5155000000000016,-0.015500000000001624,0.015500000000001624,0.00024025000000005032
+Random Forest,post_augmentation_validation,SYN_0023,,Synthetic duplicate control,bootstrap-resampling,87.0,6.0,200.0,1.2,1.2109999999999963,-0.010999999999996346,0.010999999999996346,0.0001209999999999196
+Random Forest,post_augmentation_validation,SYN_0024,,Synthetic duplicate control,bootstrap-resampling,69.0,6.0,600.0,2.1,2.1665095238095216,-0.06650952380952146,0.06650952380952146,0.004423516757369302
+Random Forest,post_augmentation_validation,SYN_0027,,Synthetic duplicate control,bootstrap-resampling,91.0,4.0,400.0,1.0,0.9912833333333316,0.008716666666668371,0.008716666666668371,7.59802777778075e-05
+Random Forest,post_augmentation_validation,SYN_0041,,Synthetic duplicate control,bootstrap-resampling,82.0,6.0,200.0,1.5,1.4159999999999995,0.08400000000000052,0.08400000000000052,0.007056000000000087
+Random Forest,post_augmentation_validation,SYN_0046,,Synthetic duplicate control,bootstrap-resampling,84.0,6.0,600.0,1.4,1.1925000000000026,0.20749999999999735,0.20749999999999735,0.0430562499999989
+Random Forest,post_augmentation_validation,SYN_0047,,Synthetic duplicate control,bootstrap-resampling,49.0,6.0,400.0,0.7,0.7065000000000005,-0.006500000000000505,0.006500000000000505,4.225000000000657e-05
+Random Forest,post_augmentation_validation,SYN_0048,,Synthetic duplicate control,bootstrap-resampling,59.0,6.0,600.0,2.1,2.0655000000000054,0.034499999999994646,0.034499999999994646,0.0011902499999996306
+Random Forest,post_augmentation_validation,SYN_0050,,Synthetic duplicate control,bootstrap-resampling,83.0,4.0,600.0,1.0,1.0,0.0,0.0,0.0
+Random Forest,post_augmentation_validation,SYN_0062,,Synthetic duplicate control,bootstrap-resampling,69.0,4.0,600.0,2.1,2.0975750000000026,0.002424999999997457,0.002424999999997457,5.8806249999876665e-06
+Random Forest,post_augmentation_validation,SYN_0066,,Synthetic duplicate control,bootstrap-resampling,74.0,4.0,400.0,1.7,1.6934999999999951,0.006500000000004835,0.006500000000004835,4.225000000006286e-05
+Random Forest,post_augmentation_validation,SYN_0068,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,400.0,1.1,1.0537865079365079,0.046213492063492234,0.046213492063492234,0.00213568684870246
+Random Forest,post_augmentation_validation,SYN_0075,,Synthetic duplicate control,bootstrap-resampling,57.0,4.0,600.0,1.7,1.6844999999999941,0.015500000000005842,0.015500000000005842,0.00024025000000018113
+Random Forest,post_augmentation_validation,SYN_0078,,Synthetic duplicate control,bootstrap-resampling,45.0,4.0,400.0,0.4,0.40950000000000036,-0.009500000000000342,0.009500000000000342,9.025000000000649e-05
+Random Forest,post_augmentation_validation,SYN_0082,,Synthetic duplicate control,bootstrap-resampling,48.0,6.0,400.0,0.6,0.5999999999999979,2.1094237467877974e-15,2.1094237467877974e-15,4.44966854351227e-30
+Random Forest,post_augmentation_validation,SYN_0086,,Synthetic duplicate control,bootstrap-resampling,61.0,4.0,600.0,1.9,1.9079999999999953,-0.007999999999995344,0.007999999999995344,6.399999999992551e-05
+Random Forest,post_augmentation_validation,SYN_0100,,Synthetic duplicate control,bootstrap-resampling,75.0,6.0,200.0,1.8,1.7423797258297258,0.057620274170274266,0.057620274170274266,0.0033200959954575756
+Random Forest,post_augmentation_validation,SYN_0119,,Synthetic duplicate control,bootstrap-resampling,49.0,4.0,400.0,0.7,0.7170000000000004,-0.01700000000000046,0.01700000000000046,0.0002890000000000156
+Random Forest,post_augmentation_validation,SYN_0122,,Synthetic duplicate control,bootstrap-resampling,55.0,4.0,600.0,1.2,1.300011111111112,-0.10001111111111194,0.10001111111111194,0.010002222345679178
+Random Forest,post_augmentation_validation,SYN_0123,,Synthetic duplicate control,bootstrap-resampling,52.0,4.0,600.0,1.1,1.0879999999999967,0.012000000000003341,0.012000000000003341,0.00014400000000008018
+Random Forest,post_augmentation_validation,SYN_0131,,Synthetic duplicate control,bootstrap-resampling,83.0,6.0,400.0,1.0,1.0065000000000002,-0.006500000000000172,0.006500000000000172,4.225000000000224e-05
+Random Forest,post_augmentation_validation,SYN_0135,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,600.0,0.7,0.7399166666666668,-0.03991666666666682,0.03991666666666682,0.0015933402777777903
+Random Forest,post_augmentation_validation,SYN_0136,,Synthetic duplicate control,bootstrap-resampling,65.0,4.0,400.0,2.5,2.4584999999999986,0.041500000000001425,0.041500000000001425,0.0017222500000001182
+Random Forest,post_augmentation_validation,SYN_0138,,Synthetic duplicate control,bootstrap-resampling,46.0,6.0,200.0,0.4,0.4320000000000006,-0.032000000000000584,0.032000000000000584,0.0010240000000000373
+Random Forest,post_augmentation_validation,SYN_0144,,Synthetic duplicate control,bootstrap-resampling,40.0,6.0,400.0,0.0,0.0,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_4,4,Original,none,44.0,6.0,200.0,0.3,0.30588235294117644,-0.00588235294117645,0.00588235294117645,3.4602076124567226e-05
+K-Nearest Neighbors,post_augmentation_validation,REAL_6,6,Original,none,47.0,6.0,200.0,0.5,0.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_9,9,Original,none,49.0,6.0,200.0,0.9,0.8,0.09999999999999998,0.09999999999999998,0.009999999999999995
+K-Nearest Neighbors,post_augmentation_validation,REAL_13,13,Original,none,53.0,6.0,200.0,1.3,1.3,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_23,23,Original,none,70.0,6.0,200.0,2.1,2.1,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_31,31,Original,none,80.0,6.0,200.0,1.5,1.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_32,32,Original,none,82.0,6.0,200.0,1.5,1.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_40,40,Original,none,94.0,6.0,200.0,1.2,1.2,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_91,91,Original,none,53.0,4.0,400.0,1.3,1.2266666666666666,0.07333333333333347,0.07333333333333347,0.005377777777777798
+K-Nearest Neighbors,post_augmentation_validation,REAL_97,97,Original,none,60.0,4.0,400.0,2.2,2.2,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_98,98,Original,none,62.0,4.0,400.0,2.3,2.3,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_112,112,Original,none,82.0,4.0,400.0,1.4,1.4,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_116,116,Original,none,90.0,4.0,400.0,0.8,0.75,0.050000000000000044,0.050000000000000044,0.0025000000000000044
+K-Nearest Neighbors,post_augmentation_validation,REAL_119,119,Original,none,91.0,4.0,400.0,1.0,1.1,-0.10000000000000009,0.10000000000000009,0.010000000000000018
+K-Nearest Neighbors,post_augmentation_validation,REAL_134,134,Original,none,56.0,6.0,400.0,1.9,1.575,0.32499999999999996,0.32499999999999996,0.10562499999999997
+K-Nearest Neighbors,post_augmentation_validation,REAL_136,136,Original,none,59.0,6.0,400.0,2.2,1.5652173913043477,0.6347826086956525,0.6347826086956525,0.4029489603024579
+K-Nearest Neighbors,post_augmentation_validation,REAL_137,137,Original,none,62.0,6.0,400.0,2.4,2.467567567567567,-0.0675675675675671,0.0675675675675671,0.004565376186997746
+K-Nearest Neighbors,post_augmentation_validation,REAL_138,138,Original,none,65.0,6.0,400.0,2.5,2.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_145,145,Original,none,73.0,6.0,400.0,1.9,1.75,0.1499999999999999,0.1499999999999999,0.022499999999999975
+K-Nearest Neighbors,post_augmentation_validation,REAL_147,147,Original,none,76.0,6.0,400.0,1.5,1.5076923076923077,-0.007692307692307665,0.007692307692307665,5.9171597633135674e-05
+K-Nearest Neighbors,post_augmentation_validation,REAL_154,154,Original,none,86.0,6.0,400.0,0.9,0.9,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_160,160,Original,none,40.0,4.0,600.0,0.0,0.0,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_178,178,Original,none,65.0,4.0,600.0,2.2,2.4,-0.19999999999999973,0.19999999999999973,0.0399999999999999
+K-Nearest Neighbors,post_augmentation_validation,REAL_181,181,Original,none,68.0,4.0,600.0,2.3,2.2,0.09999999999999964,0.09999999999999964,0.009999999999999929
+K-Nearest Neighbors,post_augmentation_validation,REAL_183,183,Original,none,69.0,4.0,600.0,2.1,2.1,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_186,186,Original,none,74.0,4.0,600.0,1.6,1.6000000000000003,-2.220446049250313e-16,2.220446049250313e-16,4.930380657631324e-32
+K-Nearest Neighbors,post_augmentation_validation,REAL_196,196,Original,none,92.0,4.0,600.0,0.7,0.6666666666666666,0.033333333333333326,0.033333333333333326,0.0011111111111111107
+K-Nearest Neighbors,post_augmentation_validation,REAL_204,204,Original,none,47.0,6.0,600.0,0.8,0.8,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_213,213,Original,none,58.0,6.0,600.0,1.9,1.9,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_221,221,Original,none,69.0,6.0,600.0,2.2,2.1666666666666665,0.03333333333333366,0.03333333333333366,0.0011111111111111328
+K-Nearest Neighbors,post_augmentation_validation,REAL_224,224,Original,none,71.0,6.0,600.0,2.0,2.0,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_225,225,Original,none,73.0,6.0,600.0,1.7,1.7,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_231,231,Original,none,84.0,6.0,600.0,1.4,1.3105263157894735,0.08947368421052637,0.08947368421052637,0.008005540166204996
+K-Nearest Neighbors,post_augmentation_validation,REAL_234,234,Original,none,90.0,6.0,600.0,0.9,0.9,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,REAL_236,236,Original,none,94.0,6.0,600.0,0.9,0.95,-0.04999999999999993,0.04999999999999993,0.0024999999999999935
+K-Nearest Neighbors,post_augmentation_validation,SYN_0007,,Synthetic duplicate control,bootstrap-resampling,60.0,6.0,200.0,2.0,2.0,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0016,,Synthetic duplicate control,bootstrap-resampling,85.0,4.0,600.0,0.9,0.9,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0020,,Synthetic duplicate control,bootstrap-resampling,50.0,6.0,400.0,0.8,0.8,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0021,,Synthetic duplicate control,bootstrap-resampling,65.0,6.0,400.0,2.5,2.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0023,,Synthetic duplicate control,bootstrap-resampling,87.0,6.0,200.0,1.2,1.2,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0024,,Synthetic duplicate control,bootstrap-resampling,69.0,6.0,600.0,2.1,2.1666666666666665,-0.06666666666666643,0.06666666666666643,0.004444444444444413
+K-Nearest Neighbors,post_augmentation_validation,SYN_0027,,Synthetic duplicate control,bootstrap-resampling,91.0,4.0,400.0,1.0,1.1,-0.10000000000000009,0.10000000000000009,0.010000000000000018
+K-Nearest Neighbors,post_augmentation_validation,SYN_0041,,Synthetic duplicate control,bootstrap-resampling,82.0,6.0,200.0,1.5,1.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0046,,Synthetic duplicate control,bootstrap-resampling,84.0,6.0,600.0,1.4,1.3105263157894735,0.08947368421052637,0.08947368421052637,0.008005540166204996
+K-Nearest Neighbors,post_augmentation_validation,SYN_0047,,Synthetic duplicate control,bootstrap-resampling,49.0,6.0,400.0,0.7,0.6999999999999998,1.1102230246251565e-16,1.1102230246251565e-16,1.232595164407831e-32
+K-Nearest Neighbors,post_augmentation_validation,SYN_0048,,Synthetic duplicate control,bootstrap-resampling,59.0,6.0,600.0,2.1,2.1,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0050,,Synthetic duplicate control,bootstrap-resampling,83.0,4.0,600.0,1.0,1.0,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0062,,Synthetic duplicate control,bootstrap-resampling,69.0,4.0,600.0,2.1,2.1,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0066,,Synthetic duplicate control,bootstrap-resampling,74.0,4.0,400.0,1.7,1.7,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0068,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,400.0,1.1,1.0666666666666667,0.03333333333333344,0.03333333333333344,0.001111111111111118
+K-Nearest Neighbors,post_augmentation_validation,SYN_0075,,Synthetic duplicate control,bootstrap-resampling,57.0,4.0,600.0,1.7,1.7,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0078,,Synthetic duplicate control,bootstrap-resampling,45.0,4.0,400.0,0.4,0.4,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0082,,Synthetic duplicate control,bootstrap-resampling,48.0,6.0,400.0,0.6,0.6,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0086,,Synthetic duplicate control,bootstrap-resampling,61.0,4.0,600.0,1.9,1.8999999999999997,2.220446049250313e-16,2.220446049250313e-16,4.930380657631324e-32
+K-Nearest Neighbors,post_augmentation_validation,SYN_0100,,Synthetic duplicate control,bootstrap-resampling,75.0,6.0,200.0,1.8,1.7399999999999998,0.060000000000000275,0.060000000000000275,0.003600000000000033
+K-Nearest Neighbors,post_augmentation_validation,SYN_0119,,Synthetic duplicate control,bootstrap-resampling,49.0,4.0,400.0,0.7,0.7,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0122,,Synthetic duplicate control,bootstrap-resampling,55.0,4.0,600.0,1.2,1.2999999999999998,-0.09999999999999987,0.09999999999999987,0.009999999999999974
+K-Nearest Neighbors,post_augmentation_validation,SYN_0123,,Synthetic duplicate control,bootstrap-resampling,52.0,4.0,600.0,1.1,1.1,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0131,,Synthetic duplicate control,bootstrap-resampling,83.0,6.0,400.0,1.0,1.0,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0135,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,600.0,0.7,0.7,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0136,,Synthetic duplicate control,bootstrap-resampling,65.0,4.0,400.0,2.5,2.5,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0138,,Synthetic duplicate control,bootstrap-resampling,46.0,6.0,200.0,0.4,0.4,0.0,0.0,0.0
+K-Nearest Neighbors,post_augmentation_validation,SYN_0144,,Synthetic duplicate control,bootstrap-resampling,40.0,6.0,400.0,0.0,0.0,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_4,4,Original,none,44.0,6.0,200.0,0.3,0.4,-0.10000000000000003,0.10000000000000003,0.010000000000000007
+Decision Tree,post_augmentation_validation,REAL_6,6,Original,none,47.0,6.0,200.0,0.5,0.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_9,9,Original,none,49.0,6.0,200.0,0.9,0.8,0.09999999999999998,0.09999999999999998,0.009999999999999995
+Decision Tree,post_augmentation_validation,REAL_13,13,Original,none,53.0,6.0,200.0,1.3,1.3,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_23,23,Original,none,70.0,6.0,200.0,2.1,2.1,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_31,31,Original,none,80.0,6.0,200.0,1.5,1.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_32,32,Original,none,82.0,6.0,200.0,1.5,1.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_40,40,Original,none,94.0,6.0,200.0,1.2,1.2,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_91,91,Original,none,53.0,4.0,400.0,1.3,1.0,0.30000000000000004,0.30000000000000004,0.09000000000000002
+Decision Tree,post_augmentation_validation,REAL_97,97,Original,none,60.0,4.0,400.0,2.2,2.2,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_98,98,Original,none,62.0,4.0,400.0,2.3,2.3,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_112,112,Original,none,82.0,4.0,400.0,1.4,1.4,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_116,116,Original,none,90.0,4.0,400.0,0.8,0.75,0.050000000000000044,0.050000000000000044,0.0025000000000000044
+Decision Tree,post_augmentation_validation,REAL_119,119,Original,none,91.0,4.0,400.0,1.0,1.1,-0.10000000000000009,0.10000000000000009,0.010000000000000018
+Decision Tree,post_augmentation_validation,REAL_134,134,Original,none,56.0,6.0,400.0,1.9,1.7,0.19999999999999996,0.19999999999999996,0.03999999999999998
+Decision Tree,post_augmentation_validation,REAL_136,136,Original,none,59.0,6.0,400.0,2.2,2.0,0.20000000000000018,0.20000000000000018,0.04000000000000007
+Decision Tree,post_augmentation_validation,REAL_137,137,Original,none,62.0,6.0,400.0,2.4,2.3,0.10000000000000009,0.10000000000000009,0.010000000000000018
+Decision Tree,post_augmentation_validation,REAL_138,138,Original,none,65.0,6.0,400.0,2.5,2.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_145,145,Original,none,73.0,6.0,400.0,1.9,1.75,0.1499999999999999,0.1499999999999999,0.022499999999999975
+Decision Tree,post_augmentation_validation,REAL_147,147,Original,none,76.0,6.0,400.0,1.5,1.7399999999999998,-0.23999999999999977,0.23999999999999977,0.05759999999999989
+Decision Tree,post_augmentation_validation,REAL_154,154,Original,none,86.0,6.0,400.0,0.9,0.9,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_160,160,Original,none,40.0,4.0,600.0,0.0,0.0,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_178,178,Original,none,65.0,4.0,600.0,2.2,2.4,-0.19999999999999973,0.19999999999999973,0.0399999999999999
+Decision Tree,post_augmentation_validation,REAL_181,181,Original,none,68.0,4.0,600.0,2.3,2.2,0.09999999999999964,0.09999999999999964,0.009999999999999929
+Decision Tree,post_augmentation_validation,REAL_183,183,Original,none,69.0,4.0,600.0,2.1,2.1,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_186,186,Original,none,74.0,4.0,600.0,1.6,1.6000000000000003,-2.220446049250313e-16,2.220446049250313e-16,4.930380657631324e-32
+Decision Tree,post_augmentation_validation,REAL_196,196,Original,none,92.0,4.0,600.0,0.7,0.6666666666666666,0.033333333333333326,0.033333333333333326,0.0011111111111111107
+Decision Tree,post_augmentation_validation,REAL_204,204,Original,none,47.0,6.0,600.0,0.8,0.8,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_213,213,Original,none,58.0,6.0,600.0,1.9,1.9,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_221,221,Original,none,69.0,6.0,600.0,2.2,2.166666666666667,0.033333333333333215,0.033333333333333215,0.0011111111111111033
+Decision Tree,post_augmentation_validation,REAL_224,224,Original,none,71.0,6.0,600.0,2.0,1.9,0.10000000000000009,0.10000000000000009,0.010000000000000018
+Decision Tree,post_augmentation_validation,REAL_225,225,Original,none,73.0,6.0,600.0,1.7,1.7,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_231,231,Original,none,84.0,6.0,600.0,1.4,1.3,0.09999999999999987,0.09999999999999987,0.009999999999999974
+Decision Tree,post_augmentation_validation,REAL_234,234,Original,none,90.0,6.0,600.0,0.9,0.9,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,REAL_236,236,Original,none,94.0,6.0,600.0,0.9,0.95,-0.04999999999999993,0.04999999999999993,0.0024999999999999935
+Decision Tree,post_augmentation_validation,SYN_0007,,Synthetic duplicate control,bootstrap-resampling,60.0,6.0,200.0,2.0,2.0,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0016,,Synthetic duplicate control,bootstrap-resampling,85.0,4.0,600.0,0.9,0.9,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0020,,Synthetic duplicate control,bootstrap-resampling,50.0,6.0,400.0,0.8,0.8,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0021,,Synthetic duplicate control,bootstrap-resampling,65.0,6.0,400.0,2.5,2.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0023,,Synthetic duplicate control,bootstrap-resampling,87.0,6.0,200.0,1.2,1.2,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0024,,Synthetic duplicate control,bootstrap-resampling,69.0,6.0,600.0,2.1,2.166666666666667,-0.06666666666666687,0.06666666666666687,0.004444444444444472
+Decision Tree,post_augmentation_validation,SYN_0027,,Synthetic duplicate control,bootstrap-resampling,91.0,4.0,400.0,1.0,1.1,-0.10000000000000009,0.10000000000000009,0.010000000000000018
+Decision Tree,post_augmentation_validation,SYN_0041,,Synthetic duplicate control,bootstrap-resampling,82.0,6.0,200.0,1.5,1.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0046,,Synthetic duplicate control,bootstrap-resampling,84.0,6.0,600.0,1.4,1.3,0.09999999999999987,0.09999999999999987,0.009999999999999974
+Decision Tree,post_augmentation_validation,SYN_0047,,Synthetic duplicate control,bootstrap-resampling,49.0,6.0,400.0,0.7,0.7,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0048,,Synthetic duplicate control,bootstrap-resampling,59.0,6.0,600.0,2.1,2.1,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0050,,Synthetic duplicate control,bootstrap-resampling,83.0,4.0,600.0,1.0,1.0,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0062,,Synthetic duplicate control,bootstrap-resampling,69.0,4.0,600.0,2.1,2.1,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0066,,Synthetic duplicate control,bootstrap-resampling,74.0,4.0,400.0,1.7,1.7,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0068,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,400.0,1.1,1.0666666666666667,0.03333333333333344,0.03333333333333344,0.001111111111111118
+Decision Tree,post_augmentation_validation,SYN_0075,,Synthetic duplicate control,bootstrap-resampling,57.0,4.0,600.0,1.7,1.7,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0078,,Synthetic duplicate control,bootstrap-resampling,45.0,4.0,400.0,0.4,0.4,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0082,,Synthetic duplicate control,bootstrap-resampling,48.0,6.0,400.0,0.6,0.6,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0086,,Synthetic duplicate control,bootstrap-resampling,61.0,4.0,600.0,1.9,1.8999999999999997,2.220446049250313e-16,2.220446049250313e-16,4.930380657631324e-32
+Decision Tree,post_augmentation_validation,SYN_0100,,Synthetic duplicate control,bootstrap-resampling,75.0,6.0,200.0,1.8,1.7399999999999998,0.060000000000000275,0.060000000000000275,0.003600000000000033
+Decision Tree,post_augmentation_validation,SYN_0119,,Synthetic duplicate control,bootstrap-resampling,49.0,4.0,400.0,0.7,0.7,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0122,,Synthetic duplicate control,bootstrap-resampling,55.0,4.0,600.0,1.2,1.2999999999999998,-0.09999999999999987,0.09999999999999987,0.009999999999999974
+Decision Tree,post_augmentation_validation,SYN_0123,,Synthetic duplicate control,bootstrap-resampling,52.0,4.0,600.0,1.1,1.1,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0131,,Synthetic duplicate control,bootstrap-resampling,83.0,6.0,400.0,1.0,1.0,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0135,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,600.0,0.7,0.7,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0136,,Synthetic duplicate control,bootstrap-resampling,65.0,4.0,400.0,2.5,2.5,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0138,,Synthetic duplicate control,bootstrap-resampling,46.0,6.0,200.0,0.4,0.4,0.0,0.0,0.0
+Decision Tree,post_augmentation_validation,SYN_0144,,Synthetic duplicate control,bootstrap-resampling,40.0,6.0,400.0,0.0,0.0,0.0,0.0,0.0
+Support Vector Regression,post_augmentation_validation,REAL_4,4,Original,none,44.0,6.0,200.0,0.3,0.30474186978351225,-0.004741869783512265,0.004741869783512265,2.2485329043786652e-05
+Support Vector Regression,post_augmentation_validation,REAL_6,6,Original,none,47.0,6.0,200.0,0.5,0.5679863334223022,-0.0679863334223022,0.0679863334223022,0.0046221415322084455
+Support Vector Regression,post_augmentation_validation,REAL_9,9,Original,none,49.0,6.0,200.0,0.9,0.7856700343051222,0.11432996569487786,0.11432996569487786,0.013071341055791948
+Support Vector Regression,post_augmentation_validation,REAL_13,13,Original,none,53.0,6.0,200.0,1.3,1.2759739556149627,0.024026044385037304,0.024026044385037304,0.0005772508087917825
+Support Vector Regression,post_augmentation_validation,REAL_23,23,Original,none,70.0,6.0,200.0,2.1,2.07882044026195,0.02117955973805019,0.02117955973805019,0.00044857375069763667
+Support Vector Regression,post_augmentation_validation,REAL_31,31,Original,none,80.0,6.0,200.0,1.5,1.509358454567809,-0.009358454567808927,0.009358454567808927,8.758067189774377e-05
+Support Vector Regression,post_augmentation_validation,REAL_32,32,Original,none,82.0,6.0,200.0,1.5,1.4144957051574947,0.08550429484250532,0.08550429484250532,0.007310984436514082
+Support Vector Regression,post_augmentation_validation,REAL_40,40,Original,none,94.0,6.0,200.0,1.2,1.146941351449931,0.05305864855006903,0.05305864855006903,0.0028152201859597426
+Support Vector Regression,post_augmentation_validation,REAL_91,91,Original,none,53.0,4.0,400.0,1.3,1.2990345683991609,0.0009654316008391728,0.0009654316008391728,9.320581758988878e-07
+Support Vector Regression,post_augmentation_validation,REAL_97,97,Original,none,60.0,4.0,400.0,2.2,2.2999624859289827,-0.09996248592898249,0.09996248592898249,0.009992498593102023
+Support Vector Regression,post_augmentation_validation,REAL_98,98,Original,none,62.0,4.0,400.0,2.3,2.407112089112896,-0.10711208911289605,0.10711208911289605,0.011472999634128985
+Support Vector Regression,post_augmentation_validation,REAL_112,112,Original,none,82.0,4.0,400.0,1.4,1.3343511242838164,0.0656488757161835,0.0656488757161835,0.0043097748827989075
+Support Vector Regression,post_augmentation_validation,REAL_116,116,Original,none,90.0,4.0,400.0,0.8,0.9000509451979632,-0.1000509451979632,0.1000509451979632,0.010010191635005836
+Support Vector Regression,post_augmentation_validation,REAL_119,119,Original,none,91.0,4.0,400.0,1.0,0.9031493571441636,0.09685064285583644,0.09685064285583644,0.009380047021588784
+Support Vector Regression,post_augmentation_validation,REAL_134,134,Original,none,56.0,6.0,400.0,1.9,1.7235913148855693,0.17640868511443064,0.17640868511443064,0.031120024183802344
+Support Vector Regression,post_augmentation_validation,REAL_136,136,Original,none,59.0,6.0,400.0,2.2,2.1715428944580335,0.028457105541966676,0.028457105541966676,0.0008098068558266305
+Support Vector Regression,post_augmentation_validation,REAL_137,137,Original,none,62.0,6.0,400.0,2.4,2.4585295533604588,-0.05852955336045884,0.05852955336045884,0.003425708616574799
+Support Vector Regression,post_augmentation_validation,REAL_138,138,Original,none,65.0,6.0,400.0,2.5,2.5045534940545244,-0.004553494054524432,0.004553494054524432,2.073430810458935e-05
+Support Vector Regression,post_augmentation_validation,REAL_145,145,Original,none,73.0,6.0,400.0,1.9,1.7999456658382211,0.10005433416177878,0.10005433416177878,0.010010869784556892
+Support Vector Regression,post_augmentation_validation,REAL_147,147,Original,none,76.0,6.0,400.0,1.5,1.507843546084719,-0.007843546084719044,0.007843546084719044,6.152121518311145e-05
+Support Vector Regression,post_augmentation_validation,REAL_154,154,Original,none,86.0,6.0,400.0,0.9,0.916432236705289,-0.016432236705288927,0.016432236705288927,0.0002700184031386447
+Support Vector Regression,post_augmentation_validation,REAL_160,160,Original,none,40.0,4.0,600.0,0.0,0.09991143978597061,-0.09991143978597061,0.09991143978597061,0.009982295800105631
+Support Vector Regression,post_augmentation_validation,REAL_178,178,Original,none,65.0,4.0,600.0,2.2,2.1826609864825133,0.0173390135174869,0.0173390135174869,0.00030064138975959345
+Support Vector Regression,post_augmentation_validation,REAL_181,181,Original,none,68.0,4.0,600.0,2.3,2.0996930541086605,0.20030694589133935,0.20030694589133935,0.04012287257231595
+Support Vector Regression,post_augmentation_validation,REAL_183,183,Original,none,69.0,4.0,600.0,2.1,2.0421766675579227,0.05782333244207738,0.05782333244207738,0.0033435377747069984
+Support Vector Regression,post_augmentation_validation,REAL_186,186,Original,none,74.0,4.0,600.0,1.6,1.700339211539466,-0.1003392115394659,0.1003392115394659,0.010067957372361687
+Support Vector Regression,post_augmentation_validation,REAL_196,196,Original,none,92.0,4.0,600.0,0.7,0.6000854563760832,0.09991454362391672,0.09991454362391672,0.009982916027575558
+Support Vector Regression,post_augmentation_validation,REAL_204,204,Original,none,47.0,6.0,600.0,0.8,0.7931355607243044,0.0068644392756956885,0.0068644392756956885,4.712052656971355e-05
+Support Vector Regression,post_augmentation_validation,REAL_213,213,Original,none,58.0,6.0,600.0,1.9,1.8598293599649742,0.040170640035025684,0.040170640035025684,0.0016136803208236083
+Support Vector Regression,post_augmentation_validation,REAL_221,221,Original,none,69.0,6.0,600.0,2.2,2.215310571177482,-0.015310571177481691,0.015310571177481691,0.0002344135897807331
+Support Vector Regression,post_augmentation_validation,REAL_224,224,Original,none,71.0,6.0,600.0,2.0,1.9957434876592552,0.004256512340744756,0.004256512340744756,1.81178973069124e-05
+Support Vector Regression,post_augmentation_validation,REAL_225,225,Original,none,73.0,6.0,600.0,1.7,1.7997535936334037,-0.09975359363340375,0.09975359363340375,0.009950779442778248
+Support Vector Regression,post_augmentation_validation,REAL_231,231,Original,none,84.0,6.0,600.0,1.4,1.3441932411937896,0.05580675880621033,0.05580675880621033,0.0031143943284545343
+Support Vector Regression,post_augmentation_validation,REAL_234,234,Original,none,90.0,6.0,600.0,0.9,0.9434728453917713,-0.04347284539177132,0.04347284539177132,0.001889888286456853
+Support Vector Regression,post_augmentation_validation,REAL_236,236,Original,none,94.0,6.0,600.0,0.9,0.9000817605277982,-8.176052779818033e-05,8.176052779818033e-05,6.684783905837018e-09
+Support Vector Regression,post_augmentation_validation,SYN_0007,,Synthetic duplicate control,bootstrap-resampling,60.0,6.0,200.0,2.0,2.012550646568244,-0.012550646568243895,0.012550646568243895,0.00015751872928097225
+Support Vector Regression,post_augmentation_validation,SYN_0016,,Synthetic duplicate control,bootstrap-resampling,85.0,4.0,600.0,0.9,0.9165118331250026,-0.016511833125002595,0.016511833125002595,0.00027264063314793295
+Support Vector Regression,post_augmentation_validation,SYN_0020,,Synthetic duplicate control,bootstrap-resampling,50.0,6.0,400.0,0.8,0.8418743764288739,-0.041874376428873816,0.041874376428873816,0.001753463401307023
+Support Vector Regression,post_augmentation_validation,SYN_0021,,Synthetic duplicate control,bootstrap-resampling,65.0,6.0,400.0,2.5,2.5045534940545244,-0.004553494054524432,0.004553494054524432,2.073430810458935e-05
+Support Vector Regression,post_augmentation_validation,SYN_0023,,Synthetic duplicate control,bootstrap-resampling,87.0,6.0,200.0,1.2,1.242931940910606,-0.04293194091060615,0.04293194091060615,0.0018431515503517777
+Support Vector Regression,post_augmentation_validation,SYN_0024,,Synthetic duplicate control,bootstrap-resampling,69.0,6.0,600.0,2.1,2.215310571177482,-0.11531057117748178,0.11531057117748178,0.013296527825277092
+Support Vector Regression,post_augmentation_validation,SYN_0027,,Synthetic duplicate control,bootstrap-resampling,91.0,4.0,400.0,1.0,0.9031493571441636,0.09685064285583644,0.09685064285583644,0.009380047021588784
+Support Vector Regression,post_augmentation_validation,SYN_0041,,Synthetic duplicate control,bootstrap-resampling,82.0,6.0,200.0,1.5,1.4144957051574947,0.08550429484250532,0.08550429484250532,0.007310984436514082
+Support Vector Regression,post_augmentation_validation,SYN_0046,,Synthetic duplicate control,bootstrap-resampling,84.0,6.0,600.0,1.4,1.3441932411937896,0.05580675880621033,0.05580675880621033,0.0031143943284545343
+Support Vector Regression,post_augmentation_validation,SYN_0047,,Synthetic duplicate control,bootstrap-resampling,49.0,6.0,400.0,0.7,0.7323911185310625,-0.03239111853106258,0.03239111853106258,0.0010491845596933456
+Support Vector Regression,post_augmentation_validation,SYN_0048,,Synthetic duplicate control,bootstrap-resampling,59.0,6.0,600.0,2.1,2.0180178689612154,0.08198213103878471,0.08198213103878471,0.006721069809660468
+Support Vector Regression,post_augmentation_validation,SYN_0050,,Synthetic duplicate control,bootstrap-resampling,83.0,4.0,600.0,1.0,1.1000143414410277,-0.10001434144102772,0.10001434144102772,0.010002868493882475
+Support Vector Regression,post_augmentation_validation,SYN_0062,,Synthetic duplicate control,bootstrap-resampling,69.0,4.0,600.0,2.1,2.0421766675579227,0.05782333244207738,0.05782333244207738,0.0033435377747069984
+Support Vector Regression,post_augmentation_validation,SYN_0066,,Synthetic duplicate control,bootstrap-resampling,74.0,4.0,400.0,1.7,1.7463806323248963,-0.04638063232489631,0.04638063232489631,0.0021511630548572166
+Support Vector Regression,post_augmentation_validation,SYN_0068,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,400.0,1.1,1.0000237043695637,0.09997629563043642,0.09997629563043642,0.00999525968798442
+Support Vector Regression,post_augmentation_validation,SYN_0075,,Synthetic duplicate control,bootstrap-resampling,57.0,4.0,600.0,1.7,1.5557906606205658,0.14420933937943414,0.14420933937943414,0.020796333564252815
+Support Vector Regression,post_augmentation_validation,SYN_0078,,Synthetic duplicate control,bootstrap-resampling,45.0,4.0,400.0,0.4,0.34563858789461177,0.05436141210538825,0.05436141210538825,0.0029551631260918525
+Support Vector Regression,post_augmentation_validation,SYN_0082,,Synthetic duplicate control,bootstrap-resampling,48.0,6.0,400.0,0.6,0.635005170736162,-0.03500517073616205,0.03500517073616205,0.001225361978267856
+Support Vector Regression,post_augmentation_validation,SYN_0086,,Synthetic duplicate control,bootstrap-resampling,61.0,4.0,600.0,1.9,2.0003750734489993,-0.10037507344899943,0.10037507344899943,0.01007515536989203
+Support Vector Regression,post_augmentation_validation,SYN_0100,,Synthetic duplicate control,bootstrap-resampling,75.0,6.0,200.0,1.8,1.7958059968174982,0.004194003182501849,0.004194003182501849,1.7589662694835636e-05
+Support Vector Regression,post_augmentation_validation,SYN_0119,,Synthetic duplicate control,bootstrap-resampling,49.0,4.0,400.0,0.7,0.710517819800859,-0.010517819800859085,0.010517819800859085,0.00011062453336334344
+Support Vector Regression,post_augmentation_validation,SYN_0122,,Synthetic duplicate control,bootstrap-resampling,55.0,4.0,600.0,1.2,1.3130292567968325,-0.11302925679683251,0.11302925679683251,0.012775612892044309
+Support Vector Regression,post_augmentation_validation,SYN_0123,,Synthetic duplicate control,bootstrap-resampling,52.0,4.0,600.0,1.1,0.9998842736176594,0.10011572638234068,0.10011572638234068,0.010023158669063705
+Support Vector Regression,post_augmentation_validation,SYN_0131,,Synthetic duplicate control,bootstrap-resampling,83.0,6.0,400.0,1.0,1.047789052370576,-0.04778905237057596,0.04778905237057596,0.0022837935264776515
+Support Vector Regression,post_augmentation_validation,SYN_0135,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,600.0,0.7,0.7432741017501381,-0.04327410175013813,0.04327410175013813,0.0018726478822813078
+Support Vector Regression,post_augmentation_validation,SYN_0136,,Synthetic duplicate control,bootstrap-resampling,65.0,4.0,400.0,2.5,2.374181877498113,0.12581812250188706,0.12581812250188706,0.01583019994989986
+Support Vector Regression,post_augmentation_validation,SYN_0138,,Synthetic duplicate control,bootstrap-resampling,46.0,6.0,200.0,0.4,0.470840518118516,-0.070840518118516,0.070840518118516,0.005018379007299793
+Support Vector Regression,post_augmentation_validation,SYN_0144,,Synthetic duplicate control,bootstrap-resampling,40.0,6.0,400.0,0.0,0.10001467140249098,-0.10001467140249098,0.10001467140249098,0.010002934495748248
+Multi-Layer Perceptron,post_augmentation_validation,REAL_4,4,Original,none,44.0,6.0,200.0,0.3,0.30631381541431524,-0.006313815414315249,0.006313815414315249,3.986426508604484e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_6,6,Original,none,47.0,6.0,200.0,0.5,0.5075428857401978,-0.007542885740197791,0.007542885740197791,5.689512528967918e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_9,9,Original,none,49.0,6.0,200.0,0.9,0.7994838347314677,0.10051616526853235,0.10051616526853235,0.01010349948029091
+Multi-Layer Perceptron,post_augmentation_validation,REAL_13,13,Original,none,53.0,6.0,200.0,1.3,1.3656521987925585,-0.06565219879255846,0.06565219879255846,0.004310211206297614
+Multi-Layer Perceptron,post_augmentation_validation,REAL_23,23,Original,none,70.0,6.0,200.0,2.1,2.1449495142062744,-0.044949514206274355,0.044949514206274355,0.00202045882738006
+Multi-Layer Perceptron,post_augmentation_validation,REAL_31,31,Original,none,80.0,6.0,200.0,1.5,1.5487767246830069,-0.04877672468300687,0.04877672468300687,0.0023791688708018513
+Multi-Layer Perceptron,post_augmentation_validation,REAL_32,32,Original,none,82.0,6.0,200.0,1.5,1.469483439756049,0.030516560243950996,0.030516560243950996,0.0009312604491226905
+Multi-Layer Perceptron,post_augmentation_validation,REAL_40,40,Original,none,94.0,6.0,200.0,1.2,1.1815820118375353,0.01841798816246465,0.01841798816246465,0.0003392222879526879
+Multi-Layer Perceptron,post_augmentation_validation,REAL_91,91,Original,none,53.0,4.0,400.0,1.3,1.2434363834177906,0.05656361658220943,0.05656361658220943,0.0031994427208591977
+Multi-Layer Perceptron,post_augmentation_validation,REAL_97,97,Original,none,60.0,4.0,400.0,2.2,2.1770605778103365,0.022939422189663716,0.022939422189663716,0.0005262170903956361
+Multi-Layer Perceptron,post_augmentation_validation,REAL_98,98,Original,none,62.0,4.0,400.0,2.3,2.3263474516679326,-0.02634745166793273,0.02634745166793273,0.0006941882093940512
+Multi-Layer Perceptron,post_augmentation_validation,REAL_112,112,Original,none,82.0,4.0,400.0,1.4,1.3900580658903114,0.009941934109688466,0.009941934109688466,9.8842053841387e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_116,116,Original,none,90.0,4.0,400.0,0.8,0.8056157071279799,-0.005615707127979874,0.005615707127979874,3.153616654724397e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_119,119,Original,none,91.0,4.0,400.0,1.0,1.007268472315716,-0.007268472315715924,0.007268472315715924,5.2830689804328804e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_134,134,Original,none,56.0,6.0,400.0,1.9,1.8559702664398345,0.044029733560165374,0.044029733560165374,0.001938617437379153
+Multi-Layer Perceptron,post_augmentation_validation,REAL_136,136,Original,none,59.0,6.0,400.0,2.2,2.1508990701465853,0.049100929853414854,0.049100929853414854,0.002410901312469966
+Multi-Layer Perceptron,post_augmentation_validation,REAL_137,137,Original,none,62.0,6.0,400.0,2.4,2.4078481148927624,-0.007848114892762492,0.007848114892762492,6.159290737000043e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_138,138,Original,none,65.0,6.0,400.0,2.5,2.514622398393797,-0.014622398393797198,0.014622398393797198,0.00021381453478692289
+Multi-Layer Perceptron,post_augmentation_validation,REAL_145,145,Original,none,73.0,6.0,400.0,1.9,1.763200880133634,0.13679911986636584,0.13679911986636584,0.01871399919621233
+Multi-Layer Perceptron,post_augmentation_validation,REAL_147,147,Original,none,76.0,6.0,400.0,1.5,1.5070805913187664,-0.007080591318766372,0.007080591318766372,5.01347734233897e-05
+Multi-Layer Perceptron,post_augmentation_validation,REAL_154,154,Original,none,86.0,6.0,400.0,0.9,0.8241835491953171,0.07581645080468291,0.07581645080468291,0.005748134212618904
+Multi-Layer Perceptron,post_augmentation_validation,REAL_160,160,Original,none,40.0,4.0,600.0,0.0,-0.031382361332000785,0.031382361332000785,0.031382361332000785,0.0009848526027722581
+Multi-Layer Perceptron,post_augmentation_validation,REAL_178,178,Original,none,65.0,4.0,600.0,2.2,2.3610692964018636,-0.1610692964018634,0.1610692964018634,0.025943318243391328
+Multi-Layer Perceptron,post_augmentation_validation,REAL_181,181,Original,none,68.0,4.0,600.0,2.3,2.2240955512773377,0.07590444872266211,0.07590444872266211,0.005761485335891241
+Multi-Layer Perceptron,post_augmentation_validation,REAL_183,183,Original,none,69.0,4.0,600.0,2.1,2.1015729395566103,-0.0015729395566101978,0.0015729395566101978,2.4741388487490855e-06
+Multi-Layer Perceptron,post_augmentation_validation,REAL_186,186,Original,none,74.0,4.0,600.0,1.6,1.5834903180003714,0.016509681999628656,0.016509681999628656,0.00027256959972886245
+Multi-Layer Perceptron,post_augmentation_validation,REAL_196,196,Original,none,92.0,4.0,600.0,0.7,0.6869849617995978,0.013015038200402174,0.013015038200402174,0.00016939121935792786
+Multi-Layer Perceptron,post_augmentation_validation,REAL_204,204,Original,none,47.0,6.0,600.0,0.8,0.8151129436470217,-0.015112943647021648,0.015112943647021648,0.000228401065678052
+Multi-Layer Perceptron,post_augmentation_validation,REAL_213,213,Original,none,58.0,6.0,600.0,1.9,1.9007575161939807,-0.0007575161939807895,0.0007575161939807895,5.738307841431411e-07
+Multi-Layer Perceptron,post_augmentation_validation,REAL_221,221,Original,none,69.0,6.0,600.0,2.2,2.162172440662925,0.03782755933707538,0.03782755933707538,0.0014309242453999587
+Multi-Layer Perceptron,post_augmentation_validation,REAL_224,224,Original,none,71.0,6.0,600.0,2.0,1.9085750865954776,0.09142491340452241,0.09142491340452241,0.008358514791024422
+Multi-Layer Perceptron,post_augmentation_validation,REAL_225,225,Original,none,73.0,6.0,600.0,1.7,1.70211150393587,-0.002111503935870118,0.002111503935870118,4.458448871195e-06
+Multi-Layer Perceptron,post_augmentation_validation,REAL_231,231,Original,none,84.0,6.0,600.0,1.4,1.3223870117837653,0.07761298821623464,0.07761298821623464,0.006023775939853376
+Multi-Layer Perceptron,post_augmentation_validation,REAL_234,234,Original,none,90.0,6.0,600.0,0.9,0.9011270279642833,-0.0011270279642833225,0.0011270279642833225,1.27019203227661e-06
+Multi-Layer Perceptron,post_augmentation_validation,REAL_236,236,Original,none,94.0,6.0,600.0,0.9,0.94143921745573,-0.04143921745572998,0.04143921745572998,0.0017172087433432765
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0007,,Synthetic duplicate control,bootstrap-resampling,60.0,6.0,200.0,2.0,2.0242339579904662,-0.024233957990466237,0.024233957990466237,0.0005872847198836824
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0016,,Synthetic duplicate control,bootstrap-resampling,85.0,4.0,600.0,0.9,0.8802904961605382,0.019709503839461795,0.019709503839461795,0.00038846454159775925
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0020,,Synthetic duplicate control,bootstrap-resampling,50.0,6.0,400.0,0.8,0.8187405760229345,-0.01874057602293444,0.01874057602293444,0.00035120918967138526
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0021,,Synthetic duplicate control,bootstrap-resampling,65.0,6.0,400.0,2.5,2.514622398393797,-0.014622398393797198,0.014622398393797198,0.00021381453478692289
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0023,,Synthetic duplicate control,bootstrap-resampling,87.0,6.0,200.0,1.2,1.2194113655324375,-0.019411365532437497,0.019411365532437497,0.00037680111183390245
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0024,,Synthetic duplicate control,bootstrap-resampling,69.0,6.0,600.0,2.1,2.162172440662925,-0.06217244066292471,0.06217244066292471,0.003865412377984894
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0027,,Synthetic duplicate control,bootstrap-resampling,91.0,4.0,400.0,1.0,1.007268472315716,-0.007268472315715924,0.007268472315715924,5.2830689804328804e-05
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0041,,Synthetic duplicate control,bootstrap-resampling,82.0,6.0,200.0,1.5,1.469483439756049,0.030516560243950996,0.030516560243950996,0.0009312604491226905
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0046,,Synthetic duplicate control,bootstrap-resampling,84.0,6.0,600.0,1.4,1.3223870117837653,0.07761298821623464,0.07761298821623464,0.006023775939853376
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0047,,Synthetic duplicate control,bootstrap-resampling,49.0,6.0,400.0,0.7,0.7145831027776353,-0.014583102777635304,0.014583102777635304,0.00021266688662307452
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0048,,Synthetic duplicate control,bootstrap-resampling,59.0,6.0,600.0,2.1,2.093356249125635,0.006643750874365306,0.006643750874365306,4.413942568062977e-05
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0050,,Synthetic duplicate control,bootstrap-resampling,83.0,4.0,600.0,1.0,1.0069018129471614,-0.006901812947161412,0.006901812947161412,4.76350219576049e-05
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0062,,Synthetic duplicate control,bootstrap-resampling,69.0,4.0,600.0,2.1,2.1015729395566103,-0.0015729395566101978,0.0015729395566101978,2.4741388487490855e-06
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0066,,Synthetic duplicate control,bootstrap-resampling,74.0,4.0,400.0,1.7,1.7266792466138414,-0.026679246613841467,0.026679246613841467,0.0007117821998821714
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0068,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,400.0,1.1,1.0575790620586025,0.04242093794139756,0.04242093794139756,0.0017995359758279034
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0075,,Synthetic duplicate control,bootstrap-resampling,57.0,4.0,600.0,1.7,1.622406562830178,0.07759343716982192,0.07759343716982192,0.006020741491827102
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0078,,Synthetic duplicate control,bootstrap-resampling,45.0,4.0,400.0,0.4,0.3910638172833829,0.008936182716617114,0.008936182716617114,7.985536154476642e-05
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0082,,Synthetic duplicate control,bootstrap-resampling,48.0,6.0,400.0,0.6,0.6104256295323338,-0.010425629532333835,0.010425629532333835,0.00010869375114547144
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0086,,Synthetic duplicate control,bootstrap-resampling,61.0,4.0,600.0,1.9,1.9143945723595046,-0.014394572359504698,0.014394572359504698,0.00020720371341301667
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0100,,Synthetic duplicate control,bootstrap-resampling,75.0,6.0,200.0,1.8,1.745456016528809,0.05454398347119094,0.05454398347119094,0.00297504613290555
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0119,,Synthetic duplicate control,bootstrap-resampling,49.0,4.0,400.0,0.7,0.7593080621687565,-0.059308062168756503,0.059308062168756503,0.0035174462382130864
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0122,,Synthetic duplicate control,bootstrap-resampling,55.0,4.0,600.0,1.2,1.3108910429106617,-0.11089104291066176,0.11089104291066176,0.012296823397814228
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0123,,Synthetic duplicate control,bootstrap-resampling,52.0,4.0,600.0,1.1,1.0987676771304746,0.0012323228695254596,0.0012323228695254596,1.5186196547554629e-06
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0131,,Synthetic duplicate control,bootstrap-resampling,83.0,6.0,400.0,1.0,1.0187254727296755,-0.018725472729675507,0.018725472729675507,0.0003506433289498211
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0135,,Synthetic duplicate control,bootstrap-resampling,87.0,4.0,600.0,0.7,0.7201694572520141,-0.020169457252014134,0.020169457252014134,0.0004068070058408255
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0136,,Synthetic duplicate control,bootstrap-resampling,65.0,4.0,400.0,2.5,2.497522555741382,0.0024774442586181777,0.0024774442586181777,6.137730054560172e-06
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0138,,Synthetic duplicate control,bootstrap-resampling,46.0,6.0,200.0,0.4,0.4333758542588788,-0.03337585425887879,0.03337585425887879,0.0011139476475099175
+Multi-Layer Perceptron,post_augmentation_validation,SYN_0144,,Synthetic duplicate control,bootstrap-resampling,40.0,6.0,400.0,0.0,0.0017953970480928394,-0.0017953970480928394,0.0017953970480928394,3.2234505603004815e-06

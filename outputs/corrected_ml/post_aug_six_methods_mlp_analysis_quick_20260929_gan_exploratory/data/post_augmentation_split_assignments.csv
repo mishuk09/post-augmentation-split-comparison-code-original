@@ -1,0 +1,333 @@
+Pool_Row_ID,Data_Origin,Augmentation_Method,Source_Row_ID,Condition_ID,Group_ID,Temperature_C,Feed_Rate_rpm,Pressure_kPa,Ammonia_ppm,Synthetic_Row_ID,Generated_Within_Training_Bounds,Clipped_To_Training_Bounds,Projected_To_Observed_Factor_Level,GAN_Epochs,GAN_Architecture,Post_Augmentation_Split
+REAL_1,Original,none,1,T=40|F=6|P=200,T=40|F=6|P=200,40.0,6.0,200.0,0.0,,,,,,,training
+REAL_2,Original,none,2,T=42|F=6|P=200,T=42|F=6|P=200,42.0,6.0,200.0,0.2,,,,,,,training
+REAL_3,Original,none,3,T=43|F=6|P=200,T=43|F=6|P=200,43.0,6.0,200.0,0.3,,,,,,,training
+REAL_4,Original,none,4,T=44|F=6|P=200,T=44|F=6|P=200,44.0,6.0,200.0,0.3,,,,,,,validation
+REAL_5,Original,none,5,T=46|F=6|P=200,T=46|F=6|P=200,46.0,6.0,200.0,0.4,,,,,,,training
+REAL_6,Original,none,6,T=47|F=6|P=200,T=47|F=6|P=200,47.0,6.0,200.0,0.5,,,,,,,validation
+REAL_8,Original,none,8,T=49|F=6|P=200,T=49|F=6|P=200,49.0,6.0,200.0,0.8,,,,,,,training
+REAL_9,Original,none,9,T=49|F=6|P=200,T=49|F=6|P=200,49.0,6.0,200.0,0.9,,,,,,,validation
+REAL_10,Original,none,10,T=50|F=6|P=200,T=50|F=6|P=200,50.0,6.0,200.0,1.0,,,,,,,training
+REAL_13,Original,none,13,T=53|F=6|P=200,T=53|F=6|P=200,53.0,6.0,200.0,1.3,,,,,,,validation
+REAL_14,Original,none,14,T=54|F=6|P=200,T=54|F=6|P=200,54.0,6.0,200.0,1.5,,,,,,,training
+REAL_16,Original,none,16,T=57|F=6|P=200,T=57|F=6|P=200,57.0,6.0,200.0,1.7,,,,,,,training
+REAL_17,Original,none,17,T=58|F=6|P=200,T=58|F=6|P=200,58.0,6.0,200.0,1.8,,,,,,,training
+REAL_18,Original,none,18,T=60|F=6|P=200,T=60|F=6|P=200,60.0,6.0,200.0,2.0,,,,,,,training
+REAL_19,Original,none,19,T=62|F=6|P=200,T=62|F=6|P=200,62.0,6.0,200.0,2.2,,,,,,,training
+REAL_20,Original,none,20,T=65|F=6|P=200,T=65|F=6|P=200,65.0,6.0,200.0,2.3,,,,,,,training
+REAL_22,Original,none,22,T=67|F=6|P=200,T=67|F=6|P=200,67.0,6.0,200.0,2.1,,,,,,,training
+REAL_23,Original,none,23,T=70|F=6|P=200,T=70|F=6|P=200,70.0,6.0,200.0,2.1,,,,,,,validation
+REAL_24,Original,none,24,T=72|F=6|P=200,T=72|F=6|P=200,72.0,6.0,200.0,2.0,,,,,,,training
+REAL_26,Original,none,26,T=74|F=6|P=200,T=74|F=6|P=200,74.0,6.0,200.0,1.9,,,,,,,training
+REAL_27,Original,none,27,T=75|F=6|P=200,T=75|F=6|P=200,75.0,6.0,200.0,1.7,,,,,,,training
+REAL_28,Original,none,28,T=75|F=6|P=200,T=75|F=6|P=200,75.0,6.0,200.0,1.8,,,,,,,training
+REAL_29,Original,none,29,T=77|F=6|P=200,T=77|F=6|P=200,77.0,6.0,200.0,1.7,,,,,,,training
+REAL_30,Original,none,30,T=79|F=6|P=200,T=79|F=6|P=200,79.0,6.0,200.0,1.6,,,,,,,training
+REAL_31,Original,none,31,T=80|F=6|P=200,T=80|F=6|P=200,80.0,6.0,200.0,1.5,,,,,,,validation
+REAL_32,Original,none,32,T=82|F=6|P=200,T=82|F=6|P=200,82.0,6.0,200.0,1.5,,,,,,,validation
+REAL_33,Original,none,33,T=84|F=6|P=200,T=84|F=6|P=200,84.0,6.0,200.0,1.3,,,,,,,training
+REAL_34,Original,none,34,T=85|F=6|P=200,T=85|F=6|P=200,85.0,6.0,200.0,1.2,,,,,,,training
+REAL_35,Original,none,35,T=87|F=6|P=200,T=87|F=6|P=200,87.0,6.0,200.0,1.2,,,,,,,training
+REAL_36,Original,none,36,T=89|F=6|P=200,T=89|F=6|P=200,89.0,6.0,200.0,1.3,,,,,,,training
+REAL_37,Original,none,37,T=90|F=6|P=200,T=90|F=6|P=200,90.0,6.0,200.0,1.1,,,,,,,training
+REAL_38,Original,none,38,T=91|F=6|P=200,T=91|F=6|P=200,91.0,6.0,200.0,1.2,,,,,,,training
+REAL_39,Original,none,39,T=93|F=6|P=200,T=93|F=6|P=200,93.0,6.0,200.0,1.2,,,,,,,training
+REAL_40,Original,none,40,T=94|F=6|P=200,T=94|F=6|P=200,94.0,6.0,200.0,1.2,,,,,,,validation
+REAL_81,Original,none,81,T=40|F=4|P=400,T=40|F=4|P=400,40.0,4.0,400.0,0.0,,,,,,,training
+REAL_84,Original,none,84,T=45|F=4|P=400,T=45|F=4|P=400,45.0,4.0,400.0,0.4,,,,,,,training
+REAL_85,Original,none,85,T=46|F=4|P=400,T=46|F=4|P=400,46.0,4.0,400.0,0.4,,,,,,,training
+REAL_86,Original,none,86,T=47|F=4|P=400,T=47|F=4|P=400,47.0,4.0,400.0,0.6,,,,,,,training
+REAL_87,Original,none,87,T=49|F=4|P=400,T=49|F=4|P=400,49.0,4.0,400.0,0.7,,,,,,,training
+REAL_88,Original,none,88,T=50|F=4|P=400,T=50|F=4|P=400,50.0,4.0,400.0,0.9,,,,,,,training
+REAL_89,Original,none,89,T=51|F=4|P=400,T=51|F=4|P=400,51.0,4.0,400.0,1.0,,,,,,,training
+REAL_90,Original,none,90,T=52|F=4|P=400,T=52|F=4|P=400,52.0,4.0,400.0,1.0,,,,,,,training
+REAL_91,Original,none,91,T=53|F=4|P=400,T=53|F=4|P=400,53.0,4.0,400.0,1.3,,,,,,,validation
+REAL_95,Original,none,95,T=56|F=4|P=400,T=56|F=4|P=400,56.0,4.0,400.0,1.9,,,,,,,training
+REAL_96,Original,none,96,T=58|F=4|P=400,T=58|F=4|P=400,58.0,4.0,400.0,2.0,,,,,,,training
+REAL_97,Original,none,97,T=60|F=4|P=400,T=60|F=4|P=400,60.0,4.0,400.0,2.2,,,,,,,validation
+REAL_98,Original,none,98,T=62|F=4|P=400,T=62|F=4|P=400,62.0,4.0,400.0,2.3,,,,,,,validation
+REAL_99,Original,none,99,T=65|F=4|P=400,T=65|F=4|P=400,65.0,4.0,400.0,2.5,,,,,,,training
+REAL_102,Original,none,102,T=67|F=4|P=400,T=67|F=4|P=400,67.0,4.0,400.0,2.3,,,,,,,training
+REAL_104,Original,none,104,T=69|F=4|P=400,T=69|F=4|P=400,69.0,4.0,400.0,2.0,,,,,,,training
+REAL_105,Original,none,105,T=72|F=4|P=400,T=72|F=4|P=400,72.0,4.0,400.0,1.9,,,,,,,training
+REAL_106,Original,none,106,T=74|F=4|P=400,T=74|F=4|P=400,74.0,4.0,400.0,1.7,,,,,,,training
+REAL_107,Original,none,107,T=75|F=4|P=400,T=75|F=4|P=400,75.0,4.0,400.0,1.6,,,,,,,training
+REAL_108,Original,none,108,T=77|F=4|P=400,T=77|F=4|P=400,77.0,4.0,400.0,1.7,,,,,,,training
+REAL_109,Original,none,109,T=79|F=4|P=400,T=79|F=4|P=400,79.0,4.0,400.0,1.6,,,,,,,training
+REAL_110,Original,none,110,T=80|F=4|P=400,T=80|F=4|P=400,80.0,4.0,400.0,1.5,,,,,,,training
+REAL_111,Original,none,111,T=81|F=4|P=400,T=81|F=4|P=400,81.0,4.0,400.0,1.4,,,,,,,training
+REAL_112,Original,none,112,T=82|F=4|P=400,T=82|F=4|P=400,82.0,4.0,400.0,1.4,,,,,,,validation
+REAL_114,Original,none,114,T=87|F=4|P=400,T=87|F=4|P=400,87.0,4.0,400.0,1.1,,,,,,,training
+REAL_115,Original,none,115,T=87|F=4|P=400,T=87|F=4|P=400,87.0,4.0,400.0,1.0,,,,,,,training
+REAL_116,Original,none,116,T=90|F=4|P=400,T=90|F=4|P=400,90.0,4.0,400.0,0.8,,,,,,,validation
+REAL_117,Original,none,117,T=90|F=4|P=400,T=90|F=4|P=400,90.0,4.0,400.0,0.7,,,,,,,training
+REAL_118,Original,none,118,T=91|F=4|P=400,T=91|F=4|P=400,91.0,4.0,400.0,1.1,,,,,,,training
+REAL_119,Original,none,119,T=91|F=4|P=400,T=91|F=4|P=400,91.0,4.0,400.0,1.0,,,,,,,validation
+REAL_120,Original,none,120,T=40|F=6|P=400,T=40|F=6|P=400,40.0,6.0,400.0,0.0,,,,,,,training
+REAL_121,Original,none,121,T=43|F=6|P=400,T=43|F=6|P=400,43.0,6.0,400.0,0.3,,,,,,,training
+REAL_122,Original,none,122,T=44|F=6|P=400,T=44|F=6|P=400,44.0,6.0,400.0,0.4,,,,,,,training
+REAL_123,Original,none,123,T=45|F=6|P=400,T=45|F=6|P=400,45.0,6.0,400.0,0.5,,,,,,,training
+REAL_125,Original,none,125,T=48|F=6|P=400,T=48|F=6|P=400,48.0,6.0,400.0,0.6,,,,,,,training
+REAL_126,Original,none,126,T=49|F=6|P=400,T=49|F=6|P=400,49.0,6.0,400.0,0.7,,,,,,,training
+REAL_127,Original,none,127,T=50|F=6|P=400,T=50|F=6|P=400,50.0,6.0,400.0,0.8,,,,,,,training
+REAL_129,Original,none,129,T=51|F=6|P=400,T=51|F=6|P=400,51.0,6.0,400.0,1.1,,,,,,,training
+REAL_130,Original,none,130,T=53|F=6|P=400,T=53|F=6|P=400,53.0,6.0,400.0,1.1,,,,,,,training
+REAL_131,Original,none,131,T=54|F=6|P=400,T=54|F=6|P=400,54.0,6.0,400.0,1.5,,,,,,,training
+REAL_132,Original,none,132,T=55|F=6|P=400,T=55|F=6|P=400,55.0,6.0,400.0,1.6,,,,,,,training
+REAL_134,Original,none,134,T=56|F=6|P=400,T=56|F=6|P=400,56.0,6.0,400.0,1.9,,,,,,,validation
+REAL_136,Original,none,136,T=59|F=6|P=400,T=59|F=6|P=400,59.0,6.0,400.0,2.2,,,,,,,validation
+REAL_137,Original,none,137,T=62|F=6|P=400,T=62|F=6|P=400,62.0,6.0,400.0,2.4,,,,,,,validation
+REAL_138,Original,none,138,T=65|F=6|P=400,T=65|F=6|P=400,65.0,6.0,400.0,2.5,,,,,,,validation
+REAL_140,Original,none,140,T=66|F=6|P=400,T=66|F=6|P=400,66.0,6.0,400.0,2.5,,,,,,,training
+REAL_141,Original,none,141,T=67|F=6|P=400,T=67|F=6|P=400,67.0,6.0,400.0,2.4,,,,,,,training
+REAL_144,Original,none,144,T=70|F=6|P=400,T=70|F=6|P=400,70.0,6.0,400.0,2.2,,,,,,,training
+REAL_145,Original,none,145,T=73|F=6|P=400,T=73|F=6|P=400,73.0,6.0,400.0,1.9,,,,,,,validation
+REAL_146,Original,none,146,T=73|F=6|P=400,T=73|F=6|P=400,73.0,6.0,400.0,1.6,,,,,,,training
+REAL_147,Original,none,147,T=76|F=6|P=400,T=76|F=6|P=400,76.0,6.0,400.0,1.5,,,,,,,validation
+REAL_148,Original,none,148,T=78|F=6|P=400,T=78|F=6|P=400,78.0,6.0,400.0,1.4,,,,,,,training
+REAL_149,Original,none,149,T=80|F=6|P=400,T=80|F=6|P=400,80.0,6.0,400.0,1.3,,,,,,,training
+REAL_150,Original,none,150,T=82|F=6|P=400,T=82|F=6|P=400,82.0,6.0,400.0,1.2,,,,,,,training
+REAL_151,Original,none,151,T=83|F=6|P=400,T=83|F=6|P=400,83.0,6.0,400.0,1.0,,,,,,,training
+REAL_153,Original,none,153,T=84|F=6|P=400,T=84|F=6|P=400,84.0,6.0,400.0,0.9,,,,,,,training
+REAL_154,Original,none,154,T=86|F=6|P=400,T=86|F=6|P=400,86.0,6.0,400.0,0.9,,,,,,,validation
+REAL_156,Original,none,156,T=90|F=6|P=400,T=90|F=6|P=400,90.0,6.0,400.0,0.8,,,,,,,training
+REAL_158,Original,none,158,T=93|F=6|P=400,T=93|F=6|P=400,93.0,6.0,400.0,0.9,,,,,,,training
+REAL_159,Original,none,159,T=94|F=6|P=400,T=94|F=6|P=400,94.0,6.0,400.0,1.0,,,,,,,training
+REAL_160,Original,none,160,T=40|F=4|P=600,T=40|F=4|P=600,40.0,4.0,600.0,0.0,,,,,,,validation
+REAL_161,Original,none,161,T=42|F=4|P=600,T=42|F=4|P=600,42.0,4.0,600.0,0.2,,,,,,,training
+REAL_162,Original,none,162,T=43|F=4|P=600,T=43|F=4|P=600,43.0,4.0,600.0,0.4,,,,,,,training
+REAL_163,Original,none,163,T=44|F=4|P=600,T=44|F=4|P=600,44.0,4.0,600.0,0.5,,,,,,,training
+REAL_164,Original,none,164,T=45|F=4|P=600,T=45|F=4|P=600,45.0,4.0,600.0,0.6,,,,,,,training
+REAL_165,Original,none,165,T=47|F=4|P=600,T=47|F=4|P=600,47.0,4.0,600.0,0.7,,,,,,,training
+REAL_166,Original,none,166,T=49|F=4|P=600,T=49|F=4|P=600,49.0,4.0,600.0,0.8,,,,,,,training
+REAL_168,Original,none,168,T=50|F=4|P=600,T=50|F=4|P=600,50.0,4.0,600.0,0.9,,,,,,,training
+REAL_169,Original,none,169,T=52|F=4|P=600,T=52|F=4|P=600,52.0,4.0,600.0,1.1,,,,,,,training
+REAL_170,Original,none,170,T=54|F=4|P=600,T=54|F=4|P=600,54.0,4.0,600.0,1.2,,,,,,,training
+REAL_171,Original,none,171,T=55|F=4|P=600,T=55|F=4|P=600,55.0,4.0,600.0,1.2,,,,,,,training
+REAL_172,Original,none,172,T=55|F=4|P=600,T=55|F=4|P=600,55.0,4.0,600.0,1.4,,,,,,,training
+REAL_173,Original,none,173,T=56|F=4|P=600,T=56|F=4|P=600,56.0,4.0,600.0,1.4,,,,,,,training
+REAL_174,Original,none,174,T=57|F=4|P=600,T=57|F=4|P=600,57.0,4.0,600.0,1.7,,,,,,,training
+REAL_175,Original,none,175,T=59|F=4|P=600,T=59|F=4|P=600,59.0,4.0,600.0,1.8,,,,,,,training
+REAL_176,Original,none,176,T=61|F=4|P=600,T=61|F=4|P=600,61.0,4.0,600.0,1.9,,,,,,,training
+REAL_177,Original,none,177,T=63|F=4|P=600,T=63|F=4|P=600,63.0,4.0,600.0,2.0,,,,,,,training
+REAL_178,Original,none,178,T=65|F=4|P=600,T=65|F=4|P=600,65.0,4.0,600.0,2.2,,,,,,,validation
+REAL_179,Original,none,179,T=65|F=4|P=600,T=65|F=4|P=600,65.0,4.0,600.0,2.4,,,,,,,training
+REAL_180,Original,none,180,T=67|F=4|P=600,T=67|F=4|P=600,67.0,4.0,600.0,2.4,,,,,,,training
+REAL_181,Original,none,181,T=68|F=4|P=600,T=68|F=4|P=600,68.0,4.0,600.0,2.3,,,,,,,validation
+REAL_182,Original,none,182,T=68|F=4|P=600,T=68|F=4|P=600,68.0,4.0,600.0,2.2,,,,,,,training
+REAL_183,Original,none,183,T=69|F=4|P=600,T=69|F=4|P=600,69.0,4.0,600.0,2.1,,,,,,,validation
+REAL_184,Original,none,184,T=71|F=4|P=600,T=71|F=4|P=600,71.0,4.0,600.0,1.9,,,,,,,training
+REAL_185,Original,none,185,T=72|F=4|P=600,T=72|F=4|P=600,72.0,4.0,600.0,1.7,,,,,,,training
+REAL_186,Original,none,186,T=74|F=4|P=600,T=74|F=4|P=600,74.0,4.0,600.0,1.6,,,,,,,validation
+REAL_187,Original,none,187,T=76|F=4|P=600,T=76|F=4|P=600,76.0,4.0,600.0,1.5,,,,,,,training
+REAL_188,Original,none,188,T=79|F=4|P=600,T=79|F=4|P=600,79.0,4.0,600.0,1.6,,,,,,,training
+REAL_190,Original,none,190,T=83|F=4|P=600,T=83|F=4|P=600,83.0,4.0,600.0,1.0,,,,,,,training
+REAL_192,Original,none,192,T=85|F=4|P=600,T=85|F=4|P=600,85.0,4.0,600.0,0.9,,,,,,,training
+REAL_193,Original,none,193,T=87|F=4|P=600,T=87|F=4|P=600,87.0,4.0,600.0,0.7,,,,,,,training
+REAL_194,Original,none,194,T=89|F=4|P=600,T=89|F=4|P=600,89.0,4.0,600.0,0.7,,,,,,,training
+REAL_196,Original,none,196,T=92|F=4|P=600,T=92|F=4|P=600,92.0,4.0,600.0,0.7,,,,,,,validation
+REAL_197,Original,none,197,T=92|F=4|P=600,T=92|F=4|P=600,92.0,4.0,600.0,0.6,,,,,,,training
+REAL_198,Original,none,198,T=93|F=4|P=600,T=93|F=4|P=600,93.0,4.0,600.0,0.7,,,,,,,training
+REAL_199,Original,none,199,T=40|F=6|P=600,T=40|F=6|P=600,40.0,6.0,600.0,0.0,,,,,,,training
+REAL_200,Original,none,200,T=43|F=6|P=600,T=43|F=6|P=600,43.0,6.0,600.0,0.3,,,,,,,training
+REAL_202,Original,none,202,T=44|F=6|P=600,T=44|F=6|P=600,44.0,6.0,600.0,0.6,,,,,,,training
+REAL_204,Original,none,204,T=47|F=6|P=600,T=47|F=6|P=600,47.0,6.0,600.0,0.8,,,,,,,validation
+REAL_206,Original,none,206,T=49|F=6|P=600,T=49|F=6|P=600,49.0,6.0,600.0,1.0,,,,,,,training
+REAL_207,Original,none,207,T=51|F=6|P=600,T=51|F=6|P=600,51.0,6.0,600.0,1.1,,,,,,,training
+REAL_208,Original,none,208,T=53|F=6|P=600,T=53|F=6|P=600,53.0,6.0,600.0,1.1,,,,,,,training
+REAL_209,Original,none,209,T=55|F=6|P=600,T=55|F=6|P=600,55.0,6.0,600.0,1.3,,,,,,,training
+REAL_210,Original,none,210,T=56|F=6|P=600,T=56|F=6|P=600,56.0,6.0,600.0,1.5,,,,,,,training
+REAL_211,Original,none,211,T=57|F=6|P=600,T=57|F=6|P=600,57.0,6.0,600.0,1.6,,,,,,,training
+REAL_213,Original,none,213,T=58|F=6|P=600,T=58|F=6|P=600,58.0,6.0,600.0,1.9,,,,,,,validation
+REAL_214,Original,none,214,T=59|F=6|P=600,T=59|F=6|P=600,59.0,6.0,600.0,2.1,,,,,,,training
+REAL_215,Original,none,215,T=62|F=6|P=600,T=62|F=6|P=600,62.0,6.0,600.0,2.3,,,,,,,training
+REAL_217,Original,none,217,T=65|F=6|P=600,T=65|F=6|P=600,65.0,6.0,600.0,2.6,,,,,,,training
+REAL_219,Original,none,219,T=67|F=6|P=600,T=67|F=6|P=600,67.0,6.0,600.0,2.4,,,,,,,training
+REAL_221,Original,none,221,T=69|F=6|P=600,T=69|F=6|P=600,69.0,6.0,600.0,2.2,,,,,,,validation
+REAL_222,Original,none,222,T=69|F=6|P=600,T=69|F=6|P=600,69.0,6.0,600.0,2.1,,,,,,,training
+REAL_224,Original,none,224,T=71|F=6|P=600,T=71|F=6|P=600,71.0,6.0,600.0,2.0,,,,,,,validation
+REAL_225,Original,none,225,T=73|F=6|P=600,T=73|F=6|P=600,73.0,6.0,600.0,1.7,,,,,,,validation
+REAL_226,Original,none,226,T=74|F=6|P=600,T=74|F=6|P=600,74.0,6.0,600.0,1.7,,,,,,,training
+REAL_227,Original,none,227,T=77|F=6|P=600,T=77|F=6|P=600,77.0,6.0,600.0,1.9,,,,,,,training
+REAL_229,Original,none,229,T=82|F=6|P=600,T=82|F=6|P=600,82.0,6.0,600.0,1.5,,,,,,,training
+REAL_230,Original,none,230,T=83|F=6|P=600,T=83|F=6|P=600,83.0,6.0,600.0,1.3,,,,,,,training
+REAL_231,Original,none,231,T=84|F=6|P=600,T=84|F=6|P=600,84.0,6.0,600.0,1.4,,,,,,,validation
+REAL_233,Original,none,233,T=87|F=6|P=600,T=87|F=6|P=600,87.0,6.0,600.0,1.2,,,,,,,training
+REAL_234,Original,none,234,T=90|F=6|P=600,T=90|F=6|P=600,90.0,6.0,600.0,0.9,,,,,,,validation
+REAL_236,Original,none,236,T=94|F=6|P=600,T=94|F=6|P=600,94.0,6.0,600.0,0.9,,,,,,,validation
+REAL_237,Original,none,237,T=94|F=6|P=600,T=94|F=6|P=600,94.0,6.0,600.0,1.0,,,,,,,training
+SYN_0001,Synthetic,gan-exploratory,,,,70.33586883544922,6.0,400.0,1.2421989440917969,SYN_0001,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0002,Synthetic,gan-exploratory,,,,68.19925689697266,4.0,400.0,1.4846564531326294,SYN_0002,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0003,Synthetic,gan-exploratory,,,,71.81529998779297,6.0,400.0,1.0158408880233765,SYN_0003,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0004,Synthetic,gan-exploratory,,,,71.88382720947266,4.0,400.0,1.2331374883651733,SYN_0004,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0005,Synthetic,gan-exploratory,,,,75.07308959960938,4.0,400.0,0.9679489135742188,SYN_0005,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0006,Synthetic,gan-exploratory,,,,78.32695007324219,4.0,600.0,1.5088508129119873,SYN_0006,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0007,Synthetic,gan-exploratory,,,,76.26122283935547,6.0,400.0,0.8458914756774902,SYN_0007,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0008,Synthetic,gan-exploratory,,,,68.7916259765625,6.0,400.0,1.4028785228729248,SYN_0008,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0009,Synthetic,gan-exploratory,,,,74.25288391113281,6.0,400.0,1.1193538904190063,SYN_0009,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0010,Synthetic,gan-exploratory,,,,71.63810729980469,4.0,400.0,1.4532513618469238,SYN_0010,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0011,Synthetic,gan-exploratory,,,,69.36502075195312,4.0,400.0,1.3214410543441772,SYN_0011,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0012,Synthetic,gan-exploratory,,,,74.46478271484375,4.0,400.0,1.0252959728240967,SYN_0012,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0013,Synthetic,gan-exploratory,,,,68.52519226074219,6.0,400.0,1.272808313369751,SYN_0013,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0014,Synthetic,gan-exploratory,,,,68.92570495605469,4.0,400.0,1.3992502689361572,SYN_0014,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0015,Synthetic,gan-exploratory,,,,68.84188842773438,4.0,400.0,1.2496017217636108,SYN_0015,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0016,Synthetic,gan-exploratory,,,,71.73580169677734,4.0,400.0,1.3468780517578125,SYN_0016,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0017,Synthetic,gan-exploratory,,,,71.3284912109375,4.0,400.0,1.4051904678344727,SYN_0017,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0018,Synthetic,gan-exploratory,,,,76.53494262695312,6.0,400.0,0.9876201748847961,SYN_0018,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0019,Synthetic,gan-exploratory,,,,69.70591735839844,4.0,400.0,1.3454234600067139,SYN_0019,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0020,Synthetic,gan-exploratory,,,,70.42964935302734,6.0,400.0,1.2086617946624756,SYN_0020,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0021,Synthetic,gan-exploratory,,,,75.92518615722656,4.0,600.0,1.43765127658844,SYN_0021,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0022,Synthetic,gan-exploratory,,,,72.48884582519531,6.0,400.0,1.4754403829574585,SYN_0022,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0023,Synthetic,gan-exploratory,,,,71.70964050292969,6.0,400.0,1.1365565061569214,SYN_0023,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0024,Synthetic,gan-exploratory,,,,74.79884338378906,6.0,400.0,0.9533663988113403,SYN_0024,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0025,Synthetic,gan-exploratory,,,,68.82829284667969,4.0,400.0,1.3206573724746704,SYN_0025,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0026,Synthetic,gan-exploratory,,,,76.91314697265625,6.0,400.0,0.8805499076843262,SYN_0026,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0027,Synthetic,gan-exploratory,,,,70.333740234375,6.0,400.0,1.2260380983352661,SYN_0027,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0028,Synthetic,gan-exploratory,,,,69.74699401855469,6.0,400.0,1.2929855585098267,SYN_0028,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0029,Synthetic,gan-exploratory,,,,72.17716217041016,4.0,400.0,1.3562586307525635,SYN_0029,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0030,Synthetic,gan-exploratory,,,,71.1995620727539,6.0,400.0,1.1503525972366333,SYN_0030,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0031,Synthetic,gan-exploratory,,,,77.00263977050781,4.0,400.0,0.8772672414779663,SYN_0031,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0032,Synthetic,gan-exploratory,,,,75.71455383300781,4.0,400.0,1.0658643245697021,SYN_0032,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0033,Synthetic,gan-exploratory,,,,71.50509643554688,4.0,400.0,1.1261937618255615,SYN_0033,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0034,Synthetic,gan-exploratory,,,,73.44613647460938,4.0,400.0,1.2737534046173096,SYN_0034,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0035,Synthetic,gan-exploratory,,,,75.69329071044922,6.0,400.0,1.1713457107543945,SYN_0035,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0036,Synthetic,gan-exploratory,,,,68.8897933959961,6.0,400.0,1.2143536806106567,SYN_0036,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0037,Synthetic,gan-exploratory,,,,72.0042724609375,6.0,400.0,1.1742998361587524,SYN_0037,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0038,Synthetic,gan-exploratory,,,,71.74099731445312,6.0,400.0,0.9673804044723511,SYN_0038,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0039,Synthetic,gan-exploratory,,,,74.5928726196289,6.0,400.0,0.9971450567245483,SYN_0039,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0040,Synthetic,gan-exploratory,,,,71.16063690185547,6.0,400.0,0.992687463760376,SYN_0040,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0041,Synthetic,gan-exploratory,,,,70.61029815673828,4.0,400.0,1.1754578351974487,SYN_0041,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0042,Synthetic,gan-exploratory,,,,68.13381958007812,6.0,400.0,1.2024816274642944,SYN_0042,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0043,Synthetic,gan-exploratory,,,,70.7266845703125,6.0,400.0,1.175822138786316,SYN_0043,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0044,Synthetic,gan-exploratory,,,,72.86937713623047,4.0,400.0,1.411316990852356,SYN_0044,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0045,Synthetic,gan-exploratory,,,,69.06640625,4.0,400.0,1.2814357280731201,SYN_0045,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0046,Synthetic,gan-exploratory,,,,67.84922790527344,6.0,400.0,1.4230446815490723,SYN_0046,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0047,Synthetic,gan-exploratory,,,,75.64872741699219,6.0,400.0,0.9799383282661438,SYN_0047,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0048,Synthetic,gan-exploratory,,,,72.32499694824219,6.0,400.0,1.1018307209014893,SYN_0048,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0049,Synthetic,gan-exploratory,,,,69.51411437988281,6.0,400.0,1.3109710216522217,SYN_0049,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0050,Synthetic,gan-exploratory,,,,69.63428497314453,4.0,400.0,1.3119498491287231,SYN_0050,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0051,Synthetic,gan-exploratory,,,,70.50395202636719,4.0,400.0,1.1374436616897583,SYN_0051,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0052,Synthetic,gan-exploratory,,,,70.56099700927734,4.0,400.0,1.217608094215393,SYN_0052,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0053,Synthetic,gan-exploratory,,,,70.28984069824219,6.0,400.0,1.4381245374679565,SYN_0053,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0054,Synthetic,gan-exploratory,,,,69.90448760986328,4.0,400.0,1.2734289169311523,SYN_0054,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0055,Synthetic,gan-exploratory,,,,73.74821472167969,6.0,400.0,1.07014000415802,SYN_0055,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0056,Synthetic,gan-exploratory,,,,71.21126556396484,6.0,400.0,1.232739806175232,SYN_0056,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0057,Synthetic,gan-exploratory,,,,70.16008758544922,6.0,400.0,1.3068064451217651,SYN_0057,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0058,Synthetic,gan-exploratory,,,,72.98793029785156,4.0,400.0,1.1582398414611816,SYN_0058,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0059,Synthetic,gan-exploratory,,,,76.1800537109375,4.0,400.0,0.9569449424743652,SYN_0059,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0060,Synthetic,gan-exploratory,,,,68.28656768798828,6.0,400.0,1.30057692527771,SYN_0060,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0061,Synthetic,gan-exploratory,,,,66.95770263671875,4.0,400.0,1.3886134624481201,SYN_0061,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0062,Synthetic,gan-exploratory,,,,70.24618530273438,4.0,400.0,1.3790078163146973,SYN_0062,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0063,Synthetic,gan-exploratory,,,,70.74198913574219,4.0,400.0,1.3898955583572388,SYN_0063,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0064,Synthetic,gan-exploratory,,,,69.3311767578125,6.0,400.0,1.2800105810165405,SYN_0064,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0065,Synthetic,gan-exploratory,,,,76.78219604492188,4.0,400.0,0.9238921999931335,SYN_0065,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0066,Synthetic,gan-exploratory,,,,73.26971435546875,4.0,400.0,1.0857456922531128,SYN_0066,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0067,Synthetic,gan-exploratory,,,,77.43310546875,6.0,400.0,0.9785847067832947,SYN_0067,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0068,Synthetic,gan-exploratory,,,,70.05531311035156,4.0,400.0,1.2785571813583374,SYN_0068,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0069,Synthetic,gan-exploratory,,,,71.61286926269531,6.0,400.0,1.1899774074554443,SYN_0069,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0070,Synthetic,gan-exploratory,,,,71.14408111572266,4.0,400.0,1.2012779712677002,SYN_0070,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0071,Synthetic,gan-exploratory,,,,69.89993286132812,6.0,400.0,1.4623756408691406,SYN_0071,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0072,Synthetic,gan-exploratory,,,,70.7034912109375,4.0,400.0,1.2372779846191406,SYN_0072,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0073,Synthetic,gan-exploratory,,,,70.6067886352539,4.0,400.0,1.393532395362854,SYN_0073,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0074,Synthetic,gan-exploratory,,,,71.2492446899414,6.0,400.0,1.2656420469284058,SYN_0074,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0075,Synthetic,gan-exploratory,,,,69.09356689453125,6.0,400.0,1.253190517425537,SYN_0075,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0076,Synthetic,gan-exploratory,,,,71.92570495605469,4.0,400.0,1.1350857019424438,SYN_0076,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0077,Synthetic,gan-exploratory,,,,72.17762756347656,6.0,400.0,1.2977094650268555,SYN_0077,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0078,Synthetic,gan-exploratory,,,,72.43624877929688,4.0,400.0,1.216652750968933,SYN_0078,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0079,Synthetic,gan-exploratory,,,,69.37541198730469,6.0,400.0,1.3421788215637207,SYN_0079,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0080,Synthetic,gan-exploratory,,,,71.74384307861328,6.0,400.0,1.1511507034301758,SYN_0080,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0081,Synthetic,gan-exploratory,,,,69.811767578125,6.0,400.0,1.393457293510437,SYN_0081,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0082,Synthetic,gan-exploratory,,,,70.6059341430664,6.0,400.0,1.2907099723815918,SYN_0082,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0083,Synthetic,gan-exploratory,,,,73.87491607666016,4.0,400.0,1.2233433723449707,SYN_0083,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0084,Synthetic,gan-exploratory,,,,78.51312255859375,4.0,400.0,0.7893118262290955,SYN_0084,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0085,Synthetic,gan-exploratory,,,,69.64202880859375,6.0,400.0,1.1616032123565674,SYN_0085,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0086,Synthetic,gan-exploratory,,,,71.62374877929688,4.0,400.0,1.0424604415893555,SYN_0086,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0087,Synthetic,gan-exploratory,,,,76.04110717773438,6.0,400.0,1.144657850265503,SYN_0087,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0088,Synthetic,gan-exploratory,,,,71.96981811523438,4.0,400.0,1.3448477983474731,SYN_0088,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0089,Synthetic,gan-exploratory,,,,70.9903793334961,4.0,400.0,1.238481879234314,SYN_0089,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0090,Synthetic,gan-exploratory,,,,74.1888198852539,6.0,400.0,0.9343624711036682,SYN_0090,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0091,Synthetic,gan-exploratory,,,,71.20832824707031,6.0,400.0,1.1368862390518188,SYN_0091,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0092,Synthetic,gan-exploratory,,,,73.36112976074219,4.0,400.0,1.499661922454834,SYN_0092,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0093,Synthetic,gan-exploratory,,,,70.72677612304688,4.0,400.0,1.2534232139587402,SYN_0093,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0094,Synthetic,gan-exploratory,,,,71.10340118408203,4.0,400.0,1.2032616138458252,SYN_0094,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0095,Synthetic,gan-exploratory,,,,75.11553192138672,4.0,400.0,1.541631817817688,SYN_0095,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0096,Synthetic,gan-exploratory,,,,72.81428527832031,6.0,400.0,1.1033337116241455,SYN_0096,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0097,Synthetic,gan-exploratory,,,,72.5387191772461,4.0,400.0,1.3981119394302368,SYN_0097,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0098,Synthetic,gan-exploratory,,,,72.3893051147461,4.0,400.0,1.5434579849243164,SYN_0098,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0099,Synthetic,gan-exploratory,,,,70.13505554199219,6.0,400.0,1.2975722551345825,SYN_0099,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0100,Synthetic,gan-exploratory,,,,70.97889709472656,4.0,400.0,1.4301787614822388,SYN_0100,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0101,Synthetic,gan-exploratory,,,,71.44943237304688,6.0,400.0,1.3107606172561646,SYN_0101,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0102,Synthetic,gan-exploratory,,,,67.95431518554688,4.0,400.0,1.3637478351593018,SYN_0102,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0103,Synthetic,gan-exploratory,,,,68.37493896484375,6.0,400.0,1.347791314125061,SYN_0103,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0104,Synthetic,gan-exploratory,,,,69.26335144042969,6.0,400.0,1.138474702835083,SYN_0104,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0105,Synthetic,gan-exploratory,,,,72.14186096191406,4.0,400.0,1.1139785051345825,SYN_0105,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0106,Synthetic,gan-exploratory,,,,72.65437316894531,4.0,400.0,1.2422864437103271,SYN_0106,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0107,Synthetic,gan-exploratory,,,,68.38024139404297,6.0,400.0,1.33717679977417,SYN_0107,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0108,Synthetic,gan-exploratory,,,,66.26585388183594,6.0,400.0,1.1609615087509155,SYN_0108,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0109,Synthetic,gan-exploratory,,,,69.83975982666016,4.0,400.0,1.4268947839736938,SYN_0109,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0110,Synthetic,gan-exploratory,,,,72.7304458618164,6.0,400.0,1.1036003828048706,SYN_0110,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0111,Synthetic,gan-exploratory,,,,72.29706573486328,6.0,400.0,1.1608762741088867,SYN_0111,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0112,Synthetic,gan-exploratory,,,,69.40230560302734,6.0,400.0,1.2942664623260498,SYN_0112,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0113,Synthetic,gan-exploratory,,,,73.94772338867188,4.0,400.0,1.4266239404678345,SYN_0113,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0114,Synthetic,gan-exploratory,,,,71.03614044189453,4.0,400.0,1.4232484102249146,SYN_0114,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0115,Synthetic,gan-exploratory,,,,71.66748046875,4.0,400.0,1.0824004411697388,SYN_0115,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0116,Synthetic,gan-exploratory,,,,74.16879272460938,4.0,400.0,0.9126789569854736,SYN_0116,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0117,Synthetic,gan-exploratory,,,,69.28923797607422,4.0,400.0,1.398206114768982,SYN_0117,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0118,Synthetic,gan-exploratory,,,,68.07855987548828,4.0,400.0,1.3468176126480103,SYN_0118,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0119,Synthetic,gan-exploratory,,,,76.62398529052734,4.0,400.0,0.8733371496200562,SYN_0119,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0120,Synthetic,gan-exploratory,,,,70.84184265136719,4.0,400.0,1.521752119064331,SYN_0120,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0121,Synthetic,gan-exploratory,,,,72.14424133300781,6.0,400.0,1.1303465366363525,SYN_0121,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0122,Synthetic,gan-exploratory,,,,68.90446472167969,6.0,400.0,1.3310993909835815,SYN_0122,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0123,Synthetic,gan-exploratory,,,,70.23719787597656,4.0,400.0,1.3075069189071655,SYN_0123,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0124,Synthetic,gan-exploratory,,,,75.64872741699219,6.0,400.0,0.999536395072937,SYN_0124,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0125,Synthetic,gan-exploratory,,,,75.41324615478516,6.0,400.0,1.1830952167510986,SYN_0125,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0126,Synthetic,gan-exploratory,,,,68.84571838378906,6.0,400.0,1.3431001901626587,SYN_0126,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0127,Synthetic,gan-exploratory,,,,67.69783782958984,6.0,400.0,1.1610089540481567,SYN_0127,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0128,Synthetic,gan-exploratory,,,,68.1609878540039,4.0,400.0,1.3343300819396973,SYN_0128,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0129,Synthetic,gan-exploratory,,,,72.01936340332031,4.0,400.0,1.113818645477295,SYN_0129,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0130,Synthetic,gan-exploratory,,,,75.61534118652344,6.0,400.0,1.0422009229660034,SYN_0130,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0131,Synthetic,gan-exploratory,,,,78.078857421875,6.0,400.0,0.8163748979568481,SYN_0131,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0132,Synthetic,gan-exploratory,,,,70.92535400390625,6.0,400.0,1.3879927396774292,SYN_0132,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0133,Synthetic,gan-exploratory,,,,68.93526458740234,4.0,400.0,1.3875154256820679,SYN_0133,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0134,Synthetic,gan-exploratory,,,,74.66120147705078,6.0,400.0,1.043258786201477,SYN_0134,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0135,Synthetic,gan-exploratory,,,,68.70645141601562,6.0,400.0,1.3822453022003174,SYN_0135,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0136,Synthetic,gan-exploratory,,,,78.60972595214844,6.0,400.0,0.8032741546630859,SYN_0136,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0137,Synthetic,gan-exploratory,,,,70.55607604980469,4.0,400.0,1.3606135845184326,SYN_0137,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0138,Synthetic,gan-exploratory,,,,72.22859191894531,4.0,400.0,1.0890620946884155,SYN_0138,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0139,Synthetic,gan-exploratory,,,,69.46600341796875,6.0,400.0,1.499476432800293,SYN_0139,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0140,Synthetic,gan-exploratory,,,,72.6235580444336,6.0,400.0,1.0284518003463745,SYN_0140,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0141,Synthetic,gan-exploratory,,,,73.11320495605469,4.0,400.0,1.5725675821304321,SYN_0141,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0142,Synthetic,gan-exploratory,,,,72.21988677978516,6.0,400.0,1.2484102249145508,SYN_0142,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0143,Synthetic,gan-exploratory,,,,70.30622100830078,4.0,400.0,1.564137578010559,SYN_0143,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0144,Synthetic,gan-exploratory,,,,70.11872863769531,6.0,400.0,1.3004302978515625,SYN_0144,True,False,True,20.0,Joint continuous MLP GAN,validation
+SYN_0145,Synthetic,gan-exploratory,,,,71.11073303222656,6.0,400.0,1.429344892501831,SYN_0145,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0146,Synthetic,gan-exploratory,,,,71.79574584960938,6.0,400.0,1.246239423751831,SYN_0146,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0147,Synthetic,gan-exploratory,,,,69.81402587890625,6.0,400.0,1.3806904554367065,SYN_0147,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0148,Synthetic,gan-exploratory,,,,68.50997924804688,4.0,400.0,1.4161076545715332,SYN_0148,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0149,Synthetic,gan-exploratory,,,,69.96678924560547,4.0,400.0,1.251961588859558,SYN_0149,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0150,Synthetic,gan-exploratory,,,,69.58451080322266,6.0,400.0,1.1725565195083618,SYN_0150,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0151,Synthetic,gan-exploratory,,,,73.61856842041016,6.0,400.0,1.0895912647247314,SYN_0151,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0152,Synthetic,gan-exploratory,,,,68.18931579589844,6.0,400.0,1.4125360250473022,SYN_0152,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0153,Synthetic,gan-exploratory,,,,71.9738540649414,4.0,400.0,1.1240235567092896,SYN_0153,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0154,Synthetic,gan-exploratory,,,,75.12244415283203,6.0,400.0,0.9946770668029785,SYN_0154,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0155,Synthetic,gan-exploratory,,,,72.00596618652344,6.0,400.0,1.1964417695999146,SYN_0155,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0156,Synthetic,gan-exploratory,,,,73.7490005493164,6.0,400.0,1.4073975086212158,SYN_0156,True,False,True,20.0,Joint continuous MLP GAN,training
+SYN_0157,Synthetic,gan-exploratory,,,,70.30972290039062,6.0,400.0,1.2063484191894531,SYN_0157,True,False,True,20.0,Joint continuous MLP GAN,training
+TEST_7,Original,none,7,T=48|F=6|P=200,T=48|F=6|P=200,48.0,6.0,200.0,0.6,,,,,,,locked_test
+TEST_11,Original,none,11,T=51|F=6|P=200,T=51|F=6|P=200,51.0,6.0,200.0,1.0,,,,,,,locked_test
+TEST_12,Original,none,12,T=51|F=6|P=200,T=51|F=6|P=200,51.0,6.0,200.0,1.2,,,,,,,locked_test
+TEST_15,Original,none,15,T=55|F=6|P=200,T=55|F=6|P=200,55.0,6.0,200.0,1.7,,,,,,,locked_test
+TEST_25,Original,none,25,T=73|F=6|P=200,T=73|F=6|P=200,73.0,6.0,200.0,2.1,,,,,,,locked_test
+TEST_82,Original,none,82,T=43|F=4|P=400,T=43|F=4|P=400,43.0,4.0,400.0,0.3,,,,,,,locked_test
+TEST_92,Original,none,92,T=54|F=4|P=400,T=54|F=4|P=400,54.0,4.0,400.0,1.3,,,,,,,locked_test
+TEST_93,Original,none,93,T=55|F=4|P=400,T=55|F=4|P=400,55.0,4.0,400.0,1.8,,,,,,,locked_test
+TEST_101,Original,none,101,T=66|F=4|P=400,T=66|F=4|P=400,66.0,4.0,400.0,2.4,,,,,,,locked_test
+TEST_103,Original,none,103,T=66|F=4|P=400,T=66|F=4|P=400,66.0,4.0,400.0,2.1,,,,,,,locked_test
+TEST_113,Original,none,113,T=84|F=4|P=400,T=84|F=4|P=400,84.0,4.0,400.0,1.2,,,,,,,locked_test
+TEST_143,Original,none,143,T=68|F=6|P=400,T=68|F=6|P=400,68.0,6.0,400.0,2.3,,,,,,,locked_test
+TEST_155,Original,none,155,T=89|F=6|P=400,T=89|F=6|P=400,89.0,6.0,400.0,0.7,,,,,,,locked_test
+TEST_157,Original,none,157,T=92|F=6|P=400,T=92|F=6|P=400,92.0,6.0,400.0,0.7,,,,,,,locked_test
+TEST_189,Original,none,189,T=81|F=4|P=600,T=81|F=4|P=600,81.0,4.0,600.0,1.3,,,,,,,locked_test
+TEST_195,Original,none,195,T=90|F=4|P=600,T=90|F=4|P=600,90.0,4.0,600.0,0.8,,,,,,,locked_test
+TEST_228,Original,none,228,T=79|F=6|P=600,T=79|F=6|P=600,79.0,6.0,600.0,1.6,,,,,,,locked_test
+TEST_235,Original,none,235,T=91|F=6|P=600,T=91|F=6|P=600,91.0,6.0,600.0,0.8,,,,,,,locked_test

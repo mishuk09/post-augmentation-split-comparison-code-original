@@ -1,0 +1,333 @@
+Pool_Row_ID,Data_Origin,Augmentation_Method,Source_Row_ID,Condition_ID,Group_ID,Temperature_C,Feed_Rate_rpm,Pressure_kPa,Ammonia_ppm,Synthetic_Row_ID,Generated_Within_Training_Bounds,Clipped_To_Training_Bounds,Projected_To_Observed_Factor_Level,CTGAN_Epochs,CTGAN_Discrete_Columns,Post_Augmentation_Split
+REAL_1,Original,none,1,T=40|F=6|P=200,T=40|F=6|P=200,40.0,6.0,200.0,0.0,,,,,,,training
+REAL_2,Original,none,2,T=42|F=6|P=200,T=42|F=6|P=200,42.0,6.0,200.0,0.2,,,,,,,training
+REAL_3,Original,none,3,T=43|F=6|P=200,T=43|F=6|P=200,43.0,6.0,200.0,0.3,,,,,,,training
+REAL_4,Original,none,4,T=44|F=6|P=200,T=44|F=6|P=200,44.0,6.0,200.0,0.3,,,,,,,validation
+REAL_5,Original,none,5,T=46|F=6|P=200,T=46|F=6|P=200,46.0,6.0,200.0,0.4,,,,,,,training
+REAL_6,Original,none,6,T=47|F=6|P=200,T=47|F=6|P=200,47.0,6.0,200.0,0.5,,,,,,,validation
+REAL_8,Original,none,8,T=49|F=6|P=200,T=49|F=6|P=200,49.0,6.0,200.0,0.8,,,,,,,training
+REAL_9,Original,none,9,T=49|F=6|P=200,T=49|F=6|P=200,49.0,6.0,200.0,0.9,,,,,,,validation
+REAL_10,Original,none,10,T=50|F=6|P=200,T=50|F=6|P=200,50.0,6.0,200.0,1.0,,,,,,,training
+REAL_13,Original,none,13,T=53|F=6|P=200,T=53|F=6|P=200,53.0,6.0,200.0,1.3,,,,,,,validation
+REAL_14,Original,none,14,T=54|F=6|P=200,T=54|F=6|P=200,54.0,6.0,200.0,1.5,,,,,,,training
+REAL_16,Original,none,16,T=57|F=6|P=200,T=57|F=6|P=200,57.0,6.0,200.0,1.7,,,,,,,training
+REAL_17,Original,none,17,T=58|F=6|P=200,T=58|F=6|P=200,58.0,6.0,200.0,1.8,,,,,,,training
+REAL_18,Original,none,18,T=60|F=6|P=200,T=60|F=6|P=200,60.0,6.0,200.0,2.0,,,,,,,training
+REAL_19,Original,none,19,T=62|F=6|P=200,T=62|F=6|P=200,62.0,6.0,200.0,2.2,,,,,,,training
+REAL_20,Original,none,20,T=65|F=6|P=200,T=65|F=6|P=200,65.0,6.0,200.0,2.3,,,,,,,training
+REAL_22,Original,none,22,T=67|F=6|P=200,T=67|F=6|P=200,67.0,6.0,200.0,2.1,,,,,,,training
+REAL_23,Original,none,23,T=70|F=6|P=200,T=70|F=6|P=200,70.0,6.0,200.0,2.1,,,,,,,validation
+REAL_24,Original,none,24,T=72|F=6|P=200,T=72|F=6|P=200,72.0,6.0,200.0,2.0,,,,,,,training
+REAL_26,Original,none,26,T=74|F=6|P=200,T=74|F=6|P=200,74.0,6.0,200.0,1.9,,,,,,,training
+REAL_27,Original,none,27,T=75|F=6|P=200,T=75|F=6|P=200,75.0,6.0,200.0,1.7,,,,,,,training
+REAL_28,Original,none,28,T=75|F=6|P=200,T=75|F=6|P=200,75.0,6.0,200.0,1.8,,,,,,,training
+REAL_29,Original,none,29,T=77|F=6|P=200,T=77|F=6|P=200,77.0,6.0,200.0,1.7,,,,,,,training
+REAL_30,Original,none,30,T=79|F=6|P=200,T=79|F=6|P=200,79.0,6.0,200.0,1.6,,,,,,,training
+REAL_31,Original,none,31,T=80|F=6|P=200,T=80|F=6|P=200,80.0,6.0,200.0,1.5,,,,,,,validation
+REAL_32,Original,none,32,T=82|F=6|P=200,T=82|F=6|P=200,82.0,6.0,200.0,1.5,,,,,,,validation
+REAL_33,Original,none,33,T=84|F=6|P=200,T=84|F=6|P=200,84.0,6.0,200.0,1.3,,,,,,,training
+REAL_34,Original,none,34,T=85|F=6|P=200,T=85|F=6|P=200,85.0,6.0,200.0,1.2,,,,,,,training
+REAL_35,Original,none,35,T=87|F=6|P=200,T=87|F=6|P=200,87.0,6.0,200.0,1.2,,,,,,,training
+REAL_36,Original,none,36,T=89|F=6|P=200,T=89|F=6|P=200,89.0,6.0,200.0,1.3,,,,,,,training
+REAL_37,Original,none,37,T=90|F=6|P=200,T=90|F=6|P=200,90.0,6.0,200.0,1.1,,,,,,,training
+REAL_38,Original,none,38,T=91|F=6|P=200,T=91|F=6|P=200,91.0,6.0,200.0,1.2,,,,,,,training
+REAL_39,Original,none,39,T=93|F=6|P=200,T=93|F=6|P=200,93.0,6.0,200.0,1.2,,,,,,,training
+REAL_40,Original,none,40,T=94|F=6|P=200,T=94|F=6|P=200,94.0,6.0,200.0,1.2,,,,,,,validation
+REAL_81,Original,none,81,T=40|F=4|P=400,T=40|F=4|P=400,40.0,4.0,400.0,0.0,,,,,,,training
+REAL_84,Original,none,84,T=45|F=4|P=400,T=45|F=4|P=400,45.0,4.0,400.0,0.4,,,,,,,training
+REAL_85,Original,none,85,T=46|F=4|P=400,T=46|F=4|P=400,46.0,4.0,400.0,0.4,,,,,,,training
+REAL_86,Original,none,86,T=47|F=4|P=400,T=47|F=4|P=400,47.0,4.0,400.0,0.6,,,,,,,training
+REAL_87,Original,none,87,T=49|F=4|P=400,T=49|F=4|P=400,49.0,4.0,400.0,0.7,,,,,,,training
+REAL_88,Original,none,88,T=50|F=4|P=400,T=50|F=4|P=400,50.0,4.0,400.0,0.9,,,,,,,training
+REAL_89,Original,none,89,T=51|F=4|P=400,T=51|F=4|P=400,51.0,4.0,400.0,1.0,,,,,,,training
+REAL_90,Original,none,90,T=52|F=4|P=400,T=52|F=4|P=400,52.0,4.0,400.0,1.0,,,,,,,training
+REAL_91,Original,none,91,T=53|F=4|P=400,T=53|F=4|P=400,53.0,4.0,400.0,1.3,,,,,,,validation
+REAL_95,Original,none,95,T=56|F=4|P=400,T=56|F=4|P=400,56.0,4.0,400.0,1.9,,,,,,,training
+REAL_96,Original,none,96,T=58|F=4|P=400,T=58|F=4|P=400,58.0,4.0,400.0,2.0,,,,,,,training
+REAL_97,Original,none,97,T=60|F=4|P=400,T=60|F=4|P=400,60.0,4.0,400.0,2.2,,,,,,,validation
+REAL_98,Original,none,98,T=62|F=4|P=400,T=62|F=4|P=400,62.0,4.0,400.0,2.3,,,,,,,validation
+REAL_99,Original,none,99,T=65|F=4|P=400,T=65|F=4|P=400,65.0,4.0,400.0,2.5,,,,,,,training
+REAL_102,Original,none,102,T=67|F=4|P=400,T=67|F=4|P=400,67.0,4.0,400.0,2.3,,,,,,,training
+REAL_104,Original,none,104,T=69|F=4|P=400,T=69|F=4|P=400,69.0,4.0,400.0,2.0,,,,,,,training
+REAL_105,Original,none,105,T=72|F=4|P=400,T=72|F=4|P=400,72.0,4.0,400.0,1.9,,,,,,,training
+REAL_106,Original,none,106,T=74|F=4|P=400,T=74|F=4|P=400,74.0,4.0,400.0,1.7,,,,,,,training
+REAL_107,Original,none,107,T=75|F=4|P=400,T=75|F=4|P=400,75.0,4.0,400.0,1.6,,,,,,,training
+REAL_108,Original,none,108,T=77|F=4|P=400,T=77|F=4|P=400,77.0,4.0,400.0,1.7,,,,,,,training
+REAL_109,Original,none,109,T=79|F=4|P=400,T=79|F=4|P=400,79.0,4.0,400.0,1.6,,,,,,,training
+REAL_110,Original,none,110,T=80|F=4|P=400,T=80|F=4|P=400,80.0,4.0,400.0,1.5,,,,,,,training
+REAL_111,Original,none,111,T=81|F=4|P=400,T=81|F=4|P=400,81.0,4.0,400.0,1.4,,,,,,,training
+REAL_112,Original,none,112,T=82|F=4|P=400,T=82|F=4|P=400,82.0,4.0,400.0,1.4,,,,,,,validation
+REAL_114,Original,none,114,T=87|F=4|P=400,T=87|F=4|P=400,87.0,4.0,400.0,1.1,,,,,,,training
+REAL_115,Original,none,115,T=87|F=4|P=400,T=87|F=4|P=400,87.0,4.0,400.0,1.0,,,,,,,training
+REAL_116,Original,none,116,T=90|F=4|P=400,T=90|F=4|P=400,90.0,4.0,400.0,0.8,,,,,,,validation
+REAL_117,Original,none,117,T=90|F=4|P=400,T=90|F=4|P=400,90.0,4.0,400.0,0.7,,,,,,,training
+REAL_118,Original,none,118,T=91|F=4|P=400,T=91|F=4|P=400,91.0,4.0,400.0,1.1,,,,,,,training
+REAL_119,Original,none,119,T=91|F=4|P=400,T=91|F=4|P=400,91.0,4.0,400.0,1.0,,,,,,,validation
+REAL_120,Original,none,120,T=40|F=6|P=400,T=40|F=6|P=400,40.0,6.0,400.0,0.0,,,,,,,training
+REAL_121,Original,none,121,T=43|F=6|P=400,T=43|F=6|P=400,43.0,6.0,400.0,0.3,,,,,,,training
+REAL_122,Original,none,122,T=44|F=6|P=400,T=44|F=6|P=400,44.0,6.0,400.0,0.4,,,,,,,training
+REAL_123,Original,none,123,T=45|F=6|P=400,T=45|F=6|P=400,45.0,6.0,400.0,0.5,,,,,,,training
+REAL_125,Original,none,125,T=48|F=6|P=400,T=48|F=6|P=400,48.0,6.0,400.0,0.6,,,,,,,training
+REAL_126,Original,none,126,T=49|F=6|P=400,T=49|F=6|P=400,49.0,6.0,400.0,0.7,,,,,,,training
+REAL_127,Original,none,127,T=50|F=6|P=400,T=50|F=6|P=400,50.0,6.0,400.0,0.8,,,,,,,training
+REAL_129,Original,none,129,T=51|F=6|P=400,T=51|F=6|P=400,51.0,6.0,400.0,1.1,,,,,,,training
+REAL_130,Original,none,130,T=53|F=6|P=400,T=53|F=6|P=400,53.0,6.0,400.0,1.1,,,,,,,training
+REAL_131,Original,none,131,T=54|F=6|P=400,T=54|F=6|P=400,54.0,6.0,400.0,1.5,,,,,,,training
+REAL_132,Original,none,132,T=55|F=6|P=400,T=55|F=6|P=400,55.0,6.0,400.0,1.6,,,,,,,training
+REAL_134,Original,none,134,T=56|F=6|P=400,T=56|F=6|P=400,56.0,6.0,400.0,1.9,,,,,,,validation
+REAL_136,Original,none,136,T=59|F=6|P=400,T=59|F=6|P=400,59.0,6.0,400.0,2.2,,,,,,,validation
+REAL_137,Original,none,137,T=62|F=6|P=400,T=62|F=6|P=400,62.0,6.0,400.0,2.4,,,,,,,validation
+REAL_138,Original,none,138,T=65|F=6|P=400,T=65|F=6|P=400,65.0,6.0,400.0,2.5,,,,,,,validation
+REAL_140,Original,none,140,T=66|F=6|P=400,T=66|F=6|P=400,66.0,6.0,400.0,2.5,,,,,,,training
+REAL_141,Original,none,141,T=67|F=6|P=400,T=67|F=6|P=400,67.0,6.0,400.0,2.4,,,,,,,training
+REAL_144,Original,none,144,T=70|F=6|P=400,T=70|F=6|P=400,70.0,6.0,400.0,2.2,,,,,,,training
+REAL_145,Original,none,145,T=73|F=6|P=400,T=73|F=6|P=400,73.0,6.0,400.0,1.9,,,,,,,validation
+REAL_146,Original,none,146,T=73|F=6|P=400,T=73|F=6|P=400,73.0,6.0,400.0,1.6,,,,,,,training
+REAL_147,Original,none,147,T=76|F=6|P=400,T=76|F=6|P=400,76.0,6.0,400.0,1.5,,,,,,,validation
+REAL_148,Original,none,148,T=78|F=6|P=400,T=78|F=6|P=400,78.0,6.0,400.0,1.4,,,,,,,training
+REAL_149,Original,none,149,T=80|F=6|P=400,T=80|F=6|P=400,80.0,6.0,400.0,1.3,,,,,,,training
+REAL_150,Original,none,150,T=82|F=6|P=400,T=82|F=6|P=400,82.0,6.0,400.0,1.2,,,,,,,training
+REAL_151,Original,none,151,T=83|F=6|P=400,T=83|F=6|P=400,83.0,6.0,400.0,1.0,,,,,,,training
+REAL_153,Original,none,153,T=84|F=6|P=400,T=84|F=6|P=400,84.0,6.0,400.0,0.9,,,,,,,training
+REAL_154,Original,none,154,T=86|F=6|P=400,T=86|F=6|P=400,86.0,6.0,400.0,0.9,,,,,,,validation
+REAL_156,Original,none,156,T=90|F=6|P=400,T=90|F=6|P=400,90.0,6.0,400.0,0.8,,,,,,,training
+REAL_158,Original,none,158,T=93|F=6|P=400,T=93|F=6|P=400,93.0,6.0,400.0,0.9,,,,,,,training
+REAL_159,Original,none,159,T=94|F=6|P=400,T=94|F=6|P=400,94.0,6.0,400.0,1.0,,,,,,,training
+REAL_160,Original,none,160,T=40|F=4|P=600,T=40|F=4|P=600,40.0,4.0,600.0,0.0,,,,,,,validation
+REAL_161,Original,none,161,T=42|F=4|P=600,T=42|F=4|P=600,42.0,4.0,600.0,0.2,,,,,,,training
+REAL_162,Original,none,162,T=43|F=4|P=600,T=43|F=4|P=600,43.0,4.0,600.0,0.4,,,,,,,training
+REAL_163,Original,none,163,T=44|F=4|P=600,T=44|F=4|P=600,44.0,4.0,600.0,0.5,,,,,,,training
+REAL_164,Original,none,164,T=45|F=4|P=600,T=45|F=4|P=600,45.0,4.0,600.0,0.6,,,,,,,training
+REAL_165,Original,none,165,T=47|F=4|P=600,T=47|F=4|P=600,47.0,4.0,600.0,0.7,,,,,,,training
+REAL_166,Original,none,166,T=49|F=4|P=600,T=49|F=4|P=600,49.0,4.0,600.0,0.8,,,,,,,training
+REAL_168,Original,none,168,T=50|F=4|P=600,T=50|F=4|P=600,50.0,4.0,600.0,0.9,,,,,,,training
+REAL_169,Original,none,169,T=52|F=4|P=600,T=52|F=4|P=600,52.0,4.0,600.0,1.1,,,,,,,training
+REAL_170,Original,none,170,T=54|F=4|P=600,T=54|F=4|P=600,54.0,4.0,600.0,1.2,,,,,,,training
+REAL_171,Original,none,171,T=55|F=4|P=600,T=55|F=4|P=600,55.0,4.0,600.0,1.2,,,,,,,training
+REAL_172,Original,none,172,T=55|F=4|P=600,T=55|F=4|P=600,55.0,4.0,600.0,1.4,,,,,,,training
+REAL_173,Original,none,173,T=56|F=4|P=600,T=56|F=4|P=600,56.0,4.0,600.0,1.4,,,,,,,training
+REAL_174,Original,none,174,T=57|F=4|P=600,T=57|F=4|P=600,57.0,4.0,600.0,1.7,,,,,,,training
+REAL_175,Original,none,175,T=59|F=4|P=600,T=59|F=4|P=600,59.0,4.0,600.0,1.8,,,,,,,training
+REAL_176,Original,none,176,T=61|F=4|P=600,T=61|F=4|P=600,61.0,4.0,600.0,1.9,,,,,,,training
+REAL_177,Original,none,177,T=63|F=4|P=600,T=63|F=4|P=600,63.0,4.0,600.0,2.0,,,,,,,training
+REAL_178,Original,none,178,T=65|F=4|P=600,T=65|F=4|P=600,65.0,4.0,600.0,2.2,,,,,,,validation
+REAL_179,Original,none,179,T=65|F=4|P=600,T=65|F=4|P=600,65.0,4.0,600.0,2.4,,,,,,,training
+REAL_180,Original,none,180,T=67|F=4|P=600,T=67|F=4|P=600,67.0,4.0,600.0,2.4,,,,,,,training
+REAL_181,Original,none,181,T=68|F=4|P=600,T=68|F=4|P=600,68.0,4.0,600.0,2.3,,,,,,,validation
+REAL_182,Original,none,182,T=68|F=4|P=600,T=68|F=4|P=600,68.0,4.0,600.0,2.2,,,,,,,training
+REAL_183,Original,none,183,T=69|F=4|P=600,T=69|F=4|P=600,69.0,4.0,600.0,2.1,,,,,,,validation
+REAL_184,Original,none,184,T=71|F=4|P=600,T=71|F=4|P=600,71.0,4.0,600.0,1.9,,,,,,,training
+REAL_185,Original,none,185,T=72|F=4|P=600,T=72|F=4|P=600,72.0,4.0,600.0,1.7,,,,,,,training
+REAL_186,Original,none,186,T=74|F=4|P=600,T=74|F=4|P=600,74.0,4.0,600.0,1.6,,,,,,,validation
+REAL_187,Original,none,187,T=76|F=4|P=600,T=76|F=4|P=600,76.0,4.0,600.0,1.5,,,,,,,training
+REAL_188,Original,none,188,T=79|F=4|P=600,T=79|F=4|P=600,79.0,4.0,600.0,1.6,,,,,,,training
+REAL_190,Original,none,190,T=83|F=4|P=600,T=83|F=4|P=600,83.0,4.0,600.0,1.0,,,,,,,training
+REAL_192,Original,none,192,T=85|F=4|P=600,T=85|F=4|P=600,85.0,4.0,600.0,0.9,,,,,,,training
+REAL_193,Original,none,193,T=87|F=4|P=600,T=87|F=4|P=600,87.0,4.0,600.0,0.7,,,,,,,training
+REAL_194,Original,none,194,T=89|F=4|P=600,T=89|F=4|P=600,89.0,4.0,600.0,0.7,,,,,,,training
+REAL_196,Original,none,196,T=92|F=4|P=600,T=92|F=4|P=600,92.0,4.0,600.0,0.7,,,,,,,validation
+REAL_197,Original,none,197,T=92|F=4|P=600,T=92|F=4|P=600,92.0,4.0,600.0,0.6,,,,,,,training
+REAL_198,Original,none,198,T=93|F=4|P=600,T=93|F=4|P=600,93.0,4.0,600.0,0.7,,,,,,,training
+REAL_199,Original,none,199,T=40|F=6|P=600,T=40|F=6|P=600,40.0,6.0,600.0,0.0,,,,,,,training
+REAL_200,Original,none,200,T=43|F=6|P=600,T=43|F=6|P=600,43.0,6.0,600.0,0.3,,,,,,,training
+REAL_202,Original,none,202,T=44|F=6|P=600,T=44|F=6|P=600,44.0,6.0,600.0,0.6,,,,,,,training
+REAL_204,Original,none,204,T=47|F=6|P=600,T=47|F=6|P=600,47.0,6.0,600.0,0.8,,,,,,,validation
+REAL_206,Original,none,206,T=49|F=6|P=600,T=49|F=6|P=600,49.0,6.0,600.0,1.0,,,,,,,training
+REAL_207,Original,none,207,T=51|F=6|P=600,T=51|F=6|P=600,51.0,6.0,600.0,1.1,,,,,,,training
+REAL_208,Original,none,208,T=53|F=6|P=600,T=53|F=6|P=600,53.0,6.0,600.0,1.1,,,,,,,training
+REAL_209,Original,none,209,T=55|F=6|P=600,T=55|F=6|P=600,55.0,6.0,600.0,1.3,,,,,,,training
+REAL_210,Original,none,210,T=56|F=6|P=600,T=56|F=6|P=600,56.0,6.0,600.0,1.5,,,,,,,training
+REAL_211,Original,none,211,T=57|F=6|P=600,T=57|F=6|P=600,57.0,6.0,600.0,1.6,,,,,,,training
+REAL_213,Original,none,213,T=58|F=6|P=600,T=58|F=6|P=600,58.0,6.0,600.0,1.9,,,,,,,validation
+REAL_214,Original,none,214,T=59|F=6|P=600,T=59|F=6|P=600,59.0,6.0,600.0,2.1,,,,,,,training
+REAL_215,Original,none,215,T=62|F=6|P=600,T=62|F=6|P=600,62.0,6.0,600.0,2.3,,,,,,,training
+REAL_217,Original,none,217,T=65|F=6|P=600,T=65|F=6|P=600,65.0,6.0,600.0,2.6,,,,,,,training
+REAL_219,Original,none,219,T=67|F=6|P=600,T=67|F=6|P=600,67.0,6.0,600.0,2.4,,,,,,,training
+REAL_221,Original,none,221,T=69|F=6|P=600,T=69|F=6|P=600,69.0,6.0,600.0,2.2,,,,,,,validation
+REAL_222,Original,none,222,T=69|F=6|P=600,T=69|F=6|P=600,69.0,6.0,600.0,2.1,,,,,,,training
+REAL_224,Original,none,224,T=71|F=6|P=600,T=71|F=6|P=600,71.0,6.0,600.0,2.0,,,,,,,validation
+REAL_225,Original,none,225,T=73|F=6|P=600,T=73|F=6|P=600,73.0,6.0,600.0,1.7,,,,,,,validation
+REAL_226,Original,none,226,T=74|F=6|P=600,T=74|F=6|P=600,74.0,6.0,600.0,1.7,,,,,,,training
+REAL_227,Original,none,227,T=77|F=6|P=600,T=77|F=6|P=600,77.0,6.0,600.0,1.9,,,,,,,training
+REAL_229,Original,none,229,T=82|F=6|P=600,T=82|F=6|P=600,82.0,6.0,600.0,1.5,,,,,,,training
+REAL_230,Original,none,230,T=83|F=6|P=600,T=83|F=6|P=600,83.0,6.0,600.0,1.3,,,,,,,training
+REAL_231,Original,none,231,T=84|F=6|P=600,T=84|F=6|P=600,84.0,6.0,600.0,1.4,,,,,,,validation
+REAL_233,Original,none,233,T=87|F=6|P=600,T=87|F=6|P=600,87.0,6.0,600.0,1.2,,,,,,,training
+REAL_234,Original,none,234,T=90|F=6|P=600,T=90|F=6|P=600,90.0,6.0,600.0,0.9,,,,,,,validation
+REAL_236,Original,none,236,T=94|F=6|P=600,T=94|F=6|P=600,94.0,6.0,600.0,0.9,,,,,,,validation
+REAL_237,Original,none,237,T=94|F=6|P=600,T=94|F=6|P=600,94.0,6.0,600.0,1.0,,,,,,,training
+SYN_0001,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,0.7114753717592801,SYN_0001,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0002,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,55.0,6.0,200.0,1.00129006191792,SYN_0002,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0003,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,80.0,6.0,400.0,1.5494372814926782,SYN_0003,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0004,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,74.0,4.0,400.0,0.11757121765550305,SYN_0004,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0005,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,79.0,4.0,200.0,1.5342404796950269,SYN_0005,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0006,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,78.0,4.0,400.0,0.0,SYN_0006,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0007,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,63.0,4.0,600.0,1.297172384825077,SYN_0007,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0008,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,66.0,6.0,200.0,0.8059706395557102,SYN_0008,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0009,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,6.0,600.0,0.6226268846252833,SYN_0009,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0010,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,58.0,6.0,600.0,0.39311855203243307,SYN_0010,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0011,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,1.0832021717590494,SYN_0011,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0012,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,68.0,4.0,400.0,0.6200413777592932,SYN_0012,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0013,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,63.0,6.0,600.0,1.3786512127278128,SYN_0013,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0014,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,85.0,6.0,200.0,2.37108917370588,SYN_0014,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0015,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,0.18646232083014957,SYN_0015,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0016,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,83.0,6.0,600.0,0.6530945233258616,SYN_0016,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0017,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,80.0,4.0,600.0,0.0,SYN_0017,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0018,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,0.02968826563514737,SYN_0018,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0019,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,1.7466616533804598,SYN_0019,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0020,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,82.0,4.0,400.0,0.614405647791767,SYN_0020,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0021,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,73.0,6.0,600.0,0.0,SYN_0021,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0022,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,82.0,4.0,200.0,0.5293840698127275,SYN_0022,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0023,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,1.5554215464109375,SYN_0023,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0024,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,91.0,4.0,600.0,1.4554655566156733,SYN_0024,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0025,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,0.9827466252803642,SYN_0025,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0026,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,2.4007263371787047,SYN_0026,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0027,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,91.0,6.0,200.0,2.0468209080194146,SYN_0027,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0028,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,1.0880178131620377,SYN_0028,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0029,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.873468720346421,SYN_0029,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0030,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,73.0,4.0,400.0,0.0,SYN_0030,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0031,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,1.9656071733991656,SYN_0031,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0032,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,1.657854824081697,SYN_0032,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0033,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,0.0,SYN_0033,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0034,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,62.0,4.0,200.0,0.0,SYN_0034,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0035,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,68.0,6.0,400.0,0.1849701750873406,SYN_0035,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0036,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,61.0,6.0,600.0,0.9578410398237133,SYN_0036,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0037,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,90.0,6.0,400.0,0.0,SYN_0037,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0038,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,64.0,6.0,200.0,1.8023379089210416,SYN_0038,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0039,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,74.0,4.0,400.0,2.1004754875602916,SYN_0039,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0040,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,85.0,4.0,200.0,0.0,SYN_0040,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0041,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,65.0,6.0,200.0,1.7388449483171087,SYN_0041,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0042,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,93.0,6.0,200.0,2.6,SYN_0042,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0043,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,80.0,6.0,200.0,2.6,SYN_0043,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0044,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,91.0,6.0,400.0,1.1954845912728875,SYN_0044,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0045,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,91.0,6.0,200.0,0.04559712888471423,SYN_0045,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0046,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,1.702455646361047,SYN_0046,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0047,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,54.0,6.0,600.0,0.0,SYN_0047,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0048,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,74.0,4.0,400.0,0.5214996941604526,SYN_0048,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0049,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,64.0,6.0,200.0,1.2273897725574185,SYN_0049,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0050,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,70.0,4.0,400.0,0.0,SYN_0050,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0051,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,1.2956299825546533,SYN_0051,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0052,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.747947274924555,SYN_0052,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0053,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,2.042822441890133,SYN_0053,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0054,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.673941374160047,SYN_0054,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0055,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,1.226017233155733,SYN_0055,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0056,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,0.1999956708626638,SYN_0056,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0057,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,1.427871841943766,SYN_0057,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0058,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,56.0,4.0,400.0,1.4702425912887485,SYN_0058,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0059,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,2.6,SYN_0059,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0060,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,63.0,6.0,200.0,0.535154567488562,SYN_0060,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0061,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,69.0,4.0,400.0,0.0,SYN_0061,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0062,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,67.0,6.0,600.0,1.806574998377509,SYN_0062,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0063,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,76.0,6.0,400.0,1.696782708984686,SYN_0063,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0064,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,59.0,6.0,200.0,0.0,SYN_0064,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0065,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,69.0,4.0,600.0,1.379934125800304,SYN_0065,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0066,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,1.4040000950428817,SYN_0066,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0067,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,1.7711491574912586,SYN_0067,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0068,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,47.0,6.0,600.0,0.0,SYN_0068,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0069,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,60.0,6.0,400.0,0.7973710583691009,SYN_0069,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0070,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,83.0,6.0,400.0,2.1331922072807172,SYN_0070,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0071,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,76.0,6.0,600.0,0.6757990773116425,SYN_0071,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0072,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,81.0,6.0,200.0,1.132220984873789,SYN_0072,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0073,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,0.48895169514192277,SYN_0073,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0074,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,93.0,6.0,400.0,1.5768773229634385,SYN_0074,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0075,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,0.0,SYN_0075,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0076,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,56.0,6.0,400.0,0.8307964206814754,SYN_0076,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0077,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,0.6896888937415853,SYN_0077,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0078,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,1.7053671086727726,SYN_0078,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0079,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,87.0,4.0,400.0,0.0,SYN_0079,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0080,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,86.0,4.0,400.0,1.170226119069875,SYN_0080,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0081,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,6.0,200.0,0.5168607514734079,SYN_0081,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0082,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,64.0,6.0,600.0,1.762249926941644,SYN_0082,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0083,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,0.0,SYN_0083,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0084,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,0.8746681674727478,SYN_0084,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0085,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,1.26075514172823,SYN_0085,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0086,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,65.0,4.0,200.0,0.3390620624393591,SYN_0086,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0087,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,50.0,6.0,600.0,0.0,SYN_0087,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0088,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,76.0,4.0,400.0,0.17003367247112444,SYN_0088,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0089,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,2.045051910182749,SYN_0089,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0090,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,65.0,6.0,400.0,2.585878010315845,SYN_0090,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0091,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,83.0,4.0,400.0,0.0,SYN_0091,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0092,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,86.0,4.0,200.0,0.13971308741433175,SYN_0092,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0093,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,4.0,200.0,0.0383318714372457,SYN_0093,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0094,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,88.0,4.0,600.0,0.7967455293571897,SYN_0094,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0095,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,1.4193922675944632,SYN_0095,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0096,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,78.0,4.0,200.0,0.701156696286156,SYN_0096,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0097,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,1.3485087840908694,SYN_0097,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0098,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,1.585503511877813,SYN_0098,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0099,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,6.0,200.0,2.325376282275716,SYN_0099,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0100,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,57.0,6.0,200.0,0.01870423269178012,SYN_0100,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0101,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,65.0,6.0,600.0,0.6703024717671328,SYN_0101,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0102,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,0.5787664725534436,SYN_0102,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0103,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,74.0,6.0,400.0,1.3518711612605587,SYN_0103,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0104,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,77.0,6.0,400.0,1.043115582273447,SYN_0104,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0105,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,1.9196978044421906,SYN_0105,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0106,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,89.0,4.0,400.0,0.07083185945969062,SYN_0106,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0107,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,0.8236523525148078,SYN_0107,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0108,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.0,SYN_0108,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0109,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,400.0,0.5555518924991507,SYN_0109,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0110,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,0.0,SYN_0110,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0111,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,59.0,6.0,600.0,0.0,SYN_0111,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0112,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,0.07068036196690253,SYN_0112,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0113,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,1.8383505695411309,SYN_0113,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0114,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,2.0617367367768145,SYN_0114,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0115,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,6.0,600.0,0.3377243186658103,SYN_0115,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0116,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,66.0,4.0,200.0,1.1089481434021398,SYN_0116,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0117,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,72.0,6.0,600.0,0.0,SYN_0117,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0118,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,61.0,6.0,200.0,1.2022487258710517,SYN_0118,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0119,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,76.0,4.0,600.0,0.09126107562194363,SYN_0119,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0120,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,90.0,6.0,600.0,0.0,SYN_0120,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0121,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,56.0,6.0,600.0,0.3555646587693656,SYN_0121,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0122,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,0.35462895262909355,SYN_0122,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0123,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,77.0,4.0,600.0,0.201765136019035,SYN_0123,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0124,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,78.0,6.0,400.0,0.8810496508192667,SYN_0124,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0125,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,6.0,600.0,0.05691471190614472,SYN_0125,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0126,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,90.0,6.0,600.0,1.401406194239887,SYN_0126,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0127,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,63.0,6.0,200.0,0.15347490356614635,SYN_0127,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0128,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,1.0400336640724084,SYN_0128,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0129,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,59.0,4.0,600.0,1.8074785888299933,SYN_0129,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0130,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,1.8103700454255667,SYN_0130,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0131,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.1670896370294105,SYN_0131,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0132,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,93.0,4.0,200.0,1.9692728271536266,SYN_0132,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0133,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,0.215971278981561,SYN_0133,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0134,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,89.0,6.0,400.0,0.5972613945195302,SYN_0134,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0135,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,93.0,6.0,600.0,0.12991593973654925,SYN_0135,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0136,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,61.0,4.0,200.0,1.5486339613900075,SYN_0136,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0137,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,82.0,4.0,600.0,0.44949089689582145,SYN_0137,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0138,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,1.0099249859884292,SYN_0138,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0139,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,64.0,6.0,600.0,1.403990248867641,SYN_0139,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0140,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,0.15900119286020153,SYN_0140,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0141,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,89.0,4.0,400.0,0.2896331590303237,SYN_0141,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0142,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,88.0,6.0,200.0,0.9915307132085919,SYN_0142,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0143,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,92.0,4.0,200.0,1.2483283079687415,SYN_0143,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0144,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,57.0,4.0,600.0,0.910483161563718,SYN_0144,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,validation
+SYN_0145,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,0.24895184168108997,SYN_0145,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0146,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,600.0,0.3785800207824327,SYN_0146,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0147,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,1.9229527888785471,SYN_0147,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0148,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,56.0,4.0,600.0,0.40687885785648203,SYN_0148,True,False,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0149,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,1.2512518765964153,SYN_0149,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0150,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,200.0,1.9563107929213563,SYN_0150,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0151,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,64.0,6.0,200.0,0.0,SYN_0151,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0152,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.4258586240800669,SYN_0152,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0153,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,1.5481048819558383,SYN_0153,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0154,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,600.0,1.000178013141703,SYN_0154,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0155,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,6.0,200.0,0.0,SYN_0155,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0156,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,1.4323256883664923,SYN_0156,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+SYN_0157,Synthetic,<class 'ctgan.synthesizers.ctgan.CTGAN'>,,,,94.0,4.0,400.0,2.0971832987172543,SYN_0157,False,True,False,5.0,Feed_Rate_rpm|Pressure_kPa,training
+TEST_7,Original,none,7,T=48|F=6|P=200,T=48|F=6|P=200,48.0,6.0,200.0,0.6,,,,,,,locked_test
+TEST_11,Original,none,11,T=51|F=6|P=200,T=51|F=6|P=200,51.0,6.0,200.0,1.0,,,,,,,locked_test
+TEST_12,Original,none,12,T=51|F=6|P=200,T=51|F=6|P=200,51.0,6.0,200.0,1.2,,,,,,,locked_test
+TEST_15,Original,none,15,T=55|F=6|P=200,T=55|F=6|P=200,55.0,6.0,200.0,1.7,,,,,,,locked_test
+TEST_25,Original,none,25,T=73|F=6|P=200,T=73|F=6|P=200,73.0,6.0,200.0,2.1,,,,,,,locked_test
+TEST_82,Original,none,82,T=43|F=4|P=400,T=43|F=4|P=400,43.0,4.0,400.0,0.3,,,,,,,locked_test
+TEST_92,Original,none,92,T=54|F=4|P=400,T=54|F=4|P=400,54.0,4.0,400.0,1.3,,,,,,,locked_test
+TEST_93,Original,none,93,T=55|F=4|P=400,T=55|F=4|P=400,55.0,4.0,400.0,1.8,,,,,,,locked_test
+TEST_101,Original,none,101,T=66|F=4|P=400,T=66|F=4|P=400,66.0,4.0,400.0,2.4,,,,,,,locked_test
+TEST_103,Original,none,103,T=66|F=4|P=400,T=66|F=4|P=400,66.0,4.0,400.0,2.1,,,,,,,locked_test
+TEST_113,Original,none,113,T=84|F=4|P=400,T=84|F=4|P=400,84.0,4.0,400.0,1.2,,,,,,,locked_test
+TEST_143,Original,none,143,T=68|F=6|P=400,T=68|F=6|P=400,68.0,6.0,400.0,2.3,,,,,,,locked_test
+TEST_155,Original,none,155,T=89|F=6|P=400,T=89|F=6|P=400,89.0,6.0,400.0,0.7,,,,,,,locked_test
+TEST_157,Original,none,157,T=92|F=6|P=400,T=92|F=6|P=400,92.0,6.0,400.0,0.7,,,,,,,locked_test
+TEST_189,Original,none,189,T=81|F=4|P=600,T=81|F=4|P=600,81.0,4.0,600.0,1.3,,,,,,,locked_test
+TEST_195,Original,none,195,T=90|F=4|P=600,T=90|F=4|P=600,90.0,4.0,600.0,0.8,,,,,,,locked_test
+TEST_228,Original,none,228,T=79|F=6|P=600,T=79|F=6|P=600,79.0,6.0,600.0,1.6,,,,,,,locked_test
+TEST_235,Original,none,235,T=91|F=6|P=600,T=91|F=6|P=600,91.0,6.0,600.0,0.8,,,,,,,locked_test
